@@ -31716,6 +31716,210 @@
         }
       },
       "retired": false
+    },
+    {
+      "id": "herby-parmesan-meatballs",
+      "name": "Herby Parmesan Meatballs (Meal Prep, 3 Ways)",
+      "cuisine": "Italian-American",
+      "source_account": "@kalememaybe",
+      "source_url": "https://www.instagram.com/reel/DeP_Jx0hPyq/",
+      "added_date": "2026-12-03",
+      "meal_type": "dinner",
+      "prep": "~25 min",
+      "cook": "~20 min",
+      "total": "~45 min",
+      "spice_level": "Mild",
+      "serving_note": "Makes about 36 small meatballs, enough for 2 people across 3-4 meals. Macros are rough estimates for a couscous salad bowl (5 meatballs with halloumi and couscous), the heartiest of the three uses, not yet measured.",
+      "tags": [
+        "batch-cooking",
+        "beef",
+        "couscous",
+        "egg",
+        "freezer-friendly",
+        "halloumi",
+        "high-protein",
+        "meal-prep",
+        "meatballs",
+        "pesto",
+        "sheet-pan",
+        "soup",
+        "vodka-sauce"
+      ],
+      "equipment": "Sheet pan, parchment, cookie scoop, skillet, medium pot",
+      "macro_strings": {
+        "austin": "1225 cal | 64g P | 59g F | 76g C",
+        "cameron": "950 cal | 48g P | 45g F | 60g C"
+      },
+      "macros": {
+        "austin": {
+          "cal": 1225,
+          "p": 64,
+          "f": 59,
+          "c": 76
+        },
+        "cameron": {
+          "cal": 950,
+          "p": 48,
+          "f": 45,
+          "c": 60
+        }
+      },
+      "ingredients": [
+        {
+          "name": "FOR THE MEATBALLS",
+          "qty": null
+        },
+        {
+          "name": "Ground beef, 80/20",
+          "qty": "2 lb"
+        },
+        {
+          "name": "Parmesan, grated",
+          "qty": "1 cup"
+        },
+        {
+          "name": "Yellow onion, grated",
+          "qty": "1 small"
+        },
+        {
+          "name": "Garlic, finely chopped",
+          "qty": "6 cloves"
+        },
+        {
+          "name": "Breadcrumbs",
+          "qty": "1/2 cup"
+        },
+        {
+          "name": "Eggs",
+          "qty": "2 large"
+        },
+        {
+          "name": "Fresh parsley, minced",
+          "qty": "1/4 cup"
+        },
+        {
+          "name": "Fresh rosemary, finely chopped",
+          "qty": "2 tsp"
+        },
+        {
+          "name": "Oregano",
+          "qty": "1 tsp"
+        },
+        {
+          "name": "Aleppo pepper (or crushed red pepper)",
+          "qty": "1/2 tsp"
+        },
+        {
+          "name": "Salt",
+          "qty": "2 tsp"
+        },
+        {
+          "name": "FOR THE COUSCOUS SALAD (SERVES 2)",
+          "qty": null
+        },
+        {
+          "name": "Pearl couscous, uncooked",
+          "qty": "1 cup (about 2 1/2 cups cooked)"
+        },
+        {
+          "name": "Arugula",
+          "qty": "1 big handful"
+        },
+        {
+          "name": "Pickled red onions",
+          "qty": "1/3 cup"
+        },
+        {
+          "name": "Olive oil",
+          "qty": "for tossing and searing"
+        },
+        {
+          "name": "Lemons",
+          "qty": "1-2, juiced"
+        },
+        {
+          "name": "Meatballs",
+          "qty": "8-10"
+        },
+        {
+          "name": "Halloumi, cut in 1/2-inch slices",
+          "qty": "8 oz"
+        },
+        {
+          "name": "Hot honey",
+          "qty": "for drizzling"
+        },
+        {
+          "name": "FOR THE VODKA SAUCE MEATBALLS",
+          "qty": null
+        },
+        {
+          "name": "Vodka sauce, jarred or homemade",
+          "qty": "1 jar"
+        },
+        {
+          "name": "Meatballs",
+          "qty": "8-10"
+        },
+        {
+          "name": "Parmesan, grated",
+          "qty": "to serve"
+        },
+        {
+          "name": "Olive oil",
+          "qty": "to serve"
+        },
+        {
+          "name": "Crusty bread",
+          "qty": "for serving"
+        },
+        {
+          "name": "FOR THE PESTO SOUP",
+          "qty": null
+        },
+        {
+          "name": "Pearl couscous, cooked",
+          "qty": "about 2 cups"
+        },
+        {
+          "name": "Chicken broth",
+          "qty": "4 cups"
+        },
+        {
+          "name": "Meatballs",
+          "qty": "8-10"
+        },
+        {
+          "name": "Pesto",
+          "qty": "for dolloping"
+        },
+        {
+          "name": "Parmesan, grated",
+          "qty": "to top"
+        }
+      ],
+      "instructions": [
+        "Meatballs: heat the oven to 400 F and line a sheet pan with parchment. Mix the beef, Parmesan, onion, garlic, breadcrumbs, eggs, parsley, rosemary, oregano, Aleppo pepper, and salt until just combined, taking care not to overmix.",
+        "Scoop and roll into about 36 small meatballs. Bake 15-20 minutes, until they reach 165 F inside.",
+        "Couscous salad: sear the halloumi in a drizzle of olive oil over medium heat, drizzled with hot honey, 2-3 minutes per side until golden (the second side cooks faster). Toss the cooked couscous with the arugula, pickled onions, olive oil, lemon juice, and a pinch of salt. Divide between two bowls and top each with 4-5 warm meatballs and the halloumi.",
+        "Vodka sauce: warm the sauce and meatballs together in a pan over medium-low heat until everything is heated through. Serve topped with grated Parmesan and a drizzle of olive oil, with bread for dipping.",
+        "Pesto soup: bring the broth and meatballs to a low boil in a medium pot, stir in the cooked couscous, and serve topped with dollops of pesto and grated Parmesan."
+      ],
+      "batch_note": "Built for meal prep: one batch feeds two people over 3-4 meals, and the meatballs freeze well. She cooks 2 cups of pearl couscous at the start of the week because it shows up in both the salad and the soup. Reheat meatballs in the microwave at 50% power, or covered with foil in a 300 F oven for about 15 minutes.",
+      "cameron_note": "Aleppo pepper is gentle, more warmth than heat, and there is only 1/2 tsp across the whole batch. Swap in black pepper for zero heat.",
+      "seasonal_note": "",
+      "history": {
+        "first_used": null,
+        "last_used": null,
+        "times_made": 0,
+        "ratings": [],
+        "avg_rating": {
+          "austin": null,
+          "cameron": null,
+          "combined": null
+        }
+      },
+      "retired": false
     }
   ]
 }
