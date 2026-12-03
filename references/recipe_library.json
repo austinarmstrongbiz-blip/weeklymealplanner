@@ -24535,7 +24535,9 @@
         "component",
         "freezer-friendly",
         "herb",
-        "sauce"
+        "sauce",
+        "vegan",
+        "vegetarian"
       ],
       "equipment": "Cutting board, chef's knife (or food processor, pulse only), jar",
       "macro_strings": {
@@ -24617,7 +24619,9 @@
         "component",
         "sauce",
         "spicy",
-        "thai"
+        "thai",
+        "vegan",
+        "vegetarian"
       ],
       "equipment": "Dry skillet, mortar and pestle or spice grinder, jar",
       "macro_strings": {
@@ -24689,7 +24693,8 @@
         "korean",
         "marinade",
         "sauce",
-        "spicy"
+        "spicy",
+        "vegetarian"
       ],
       "equipment": "Bowl, whisk, jar",
       "macro_strings": {
@@ -24913,6 +24918,7 @@
         "component",
         "high-protein",
         "sauce",
+        "vegetarian",
         "yogurt"
       ],
       "equipment": "Bowl, jar",
@@ -24983,6 +24989,7 @@
         "oct-2026",
         "rd-week-135",
         "restaurant-dropout",
+        "rice-cooker",
         "rotisserie",
         "spicy",
         "thai"
@@ -25090,6 +25097,7 @@
       "serving_note": "Source serves 2 equal bowls. The base is rich (coconut milk and sugar), so Austin's bowl takes about half of it and Cameron's about 40%. Macros are estimates.",
       "tags": [
         "chicken",
+        "egg",
         "fall-2026",
         "fall-dinners",
         "high-protein",
@@ -25339,6 +25347,7 @@
         "restaurant-dropout",
         "sauce",
         "thai",
+        "vegetarian",
         "vegetarian-friendly"
       ],
       "equipment": "Small saucepan, fine-mesh sieve",
@@ -25432,6 +25441,7 @@
         "restaurant-dropout",
         "sauce",
         "thai",
+        "vegetarian",
         "vegetarian-friendly"
       ],
       "equipment": "Small bowl, whisk",
@@ -25517,6 +25527,8 @@
         "rd-week-135",
         "restaurant-dropout",
         "sauce",
+        "vegan",
+        "vegetarian",
         "vietnamese"
       ],
       "equipment": "Small bowl, whisk",
@@ -25598,6 +25610,7 @@
         "rd-week-135",
         "restaurant-dropout",
         "rice",
+        "rice-cooker",
         "thai",
         "vegetarian"
       ],
@@ -26164,7 +26177,8 @@
         "oct-2026",
         "rd-week-136",
         "restaurant-dropout",
-        "seafood"
+        "seafood",
+        "vegetarian"
       ],
       "equipment": "Large lidded skillet",
       "source": "Adapted from Restaurant Dropout Week 136 (10.23.2026)",
@@ -26259,6 +26273,7 @@
       "spice_level": "None",
       "serving_note": "Makes about 1\u00bd cups. Macros are counted in the dishes that use it.",
       "tags": [
+        "chicken",
         "component",
         "fall-2026",
         "fall-dinners",
@@ -26451,6 +26466,7 @@
         "rd-week-136",
         "restaurant-dropout",
         "roasted",
+        "sheet-pan",
         "squash",
         "vegan",
         "vegetarian"
@@ -26534,6 +26550,7 @@
         "rd-week-136",
         "restaurant-dropout",
         "roasted",
+        "sheet-pan",
         "vegan",
         "vegetarian"
       ],
@@ -26666,6 +26683,7 @@
       "tags": [
         "air-fryer",
         "chicken",
+        "egg",
         "fall-2026",
         "fall-dinners",
         "high-protein",
@@ -26673,7 +26691,8 @@
         "mexican",
         "oct-2026",
         "rd-week-137",
-        "restaurant-dropout"
+        "restaurant-dropout",
+        "rice-cooker"
       ],
       "equipment": "Large air fryer, rice cooker",
       "source": "Adapted from Restaurant Dropout Week 137 (10.30.2026)",
@@ -27043,6 +27062,7 @@
         "quick",
         "rd-week-137",
         "restaurant-dropout",
+        "seafood",
         "tacos"
       ],
       "equipment": "Large skillet, tabletop griddle or Loco flat-top (optional)",
@@ -27149,6 +27169,7 @@
         "quick",
         "rd-week-137",
         "restaurant-dropout",
+        "rice-cooker",
         "salmon",
         "seafood"
       ],
@@ -27250,6 +27271,7 @@
       "spice_level": "Medium",
       "serving_note": "Makes about 1 cup. Macros are counted in the dishes that use it.",
       "tags": [
+        "chicken",
         "component",
         "fall-2026",
         "fall-dinners",
@@ -27258,7 +27280,8 @@
         "oct-2026",
         "rd-week-137",
         "restaurant-dropout",
-        "sauce"
+        "sauce",
+        "spicy"
       ],
       "equipment": "Skillet, blender",
       "source": "Adapted from Restaurant Dropout Week 137 (10.30.2026)",
@@ -27353,6 +27376,7 @@
         "rd-week-137",
         "restaurant-dropout",
         "side",
+        "vegan",
         "vegetarian"
       ],
       "equipment": "Small saucepan, masher or immersion blender",
@@ -27669,6 +27693,7 @@
       "spice_level": "Mild",
       "serving_note": "Makes about \u00bc cup. Macros are counted in the dishes that use it.",
       "tags": [
+        "chicken",
         "component",
         "fall-2026",
         "fall-dinners",
@@ -27678,6 +27703,7 @@
         "pantry",
         "rd-week-137",
         "restaurant-dropout",
+        "seafood",
         "seasoning"
       ],
       "equipment": "Small bowl",
@@ -27870,7 +27896,8 @@
         "high-protein",
         "meal-prep",
         "no-cook",
-        "portioned-2026-11-05-targets"
+        "portioned-2026-11-05-targets",
+        "vegetarian"
       ],
       "equipment": "4 lidded jars",
       "macro_strings": {
@@ -27943,12 +27970,14 @@
       "tags": [
         "batch-friendly",
         "claude-built",
+        "egg",
         "eggs",
         "fall",
         "fall-2026",
         "freezer-friendly",
         "high-protein",
-        "meal-prep"
+        "meal-prep",
+        "sausage"
       ],
       "equipment": "12-cup muffin tin (silicone or greased), skillet, Breville at 325\u00b0F",
       "macro_strings": {
@@ -28034,7 +28063,8 @@
         "meal-prep",
         "no-cook",
         "pantry",
-        "portioned-2026-11-05-targets"
+        "portioned-2026-11-05-targets",
+        "tuna"
       ],
       "equipment": "Bowl, 4 deli containers",
       "macro_strings": {
@@ -28133,7 +28163,9 @@
       "total": "30 min",
       "spice_level": "None (Austin adds heat at the table)",
       "tags": [
+        "air-fryer",
         "batch-friendly",
+        "chicken",
         "claude-built",
         "fall",
         "fall-2026",
@@ -28239,7 +28271,8 @@
         "freezer-friendly",
         "high-protein",
         "reheats-well",
-        "sheet-pan"
+        "sheet-pan",
+        "vegetarian"
       ],
       "equipment": "Breville or oven at 425\u00b0F, sheet pan, parchment",
       "macro_strings": {
@@ -28350,13 +28383,16 @@
       "spice_level": "None (Austin adds heat at the table)",
       "tags": [
         "batch-friendly",
+        "chicken",
         "claude-built",
         "comfort",
         "fall",
         "fall-2026",
         "freezer-friendly",
+        "high-protein",
         "one-pot",
-        "reheats-well"
+        "reheats-well",
+        "rice-cooker"
       ],
       "equipment": "Le Creuset or Dutch oven, rice cooker",
       "macro_strings": {
@@ -28449,9 +28485,10 @@
         "fall-2026",
         "high-protein",
         "omega-3",
+        "portioned-2026-11-05-targets",
         "quick",
-        "sheet-pan",
-        "portioned-2026-11-05-targets"
+        "salmon",
+        "sheet-pan"
       ],
       "equipment": "Breville or oven at 425\u00b0F, small sheet pan",
       "macro_strings": {
@@ -28541,8 +28578,9 @@
         "fall-2026",
         "high-protein",
         "omega-3",
+        "portioned-2026-11-05-targets",
         "quick",
-        "portioned-2026-11-05-targets"
+        "salmon"
       ],
       "equipment": "Air fryer, small bowl",
       "macro_strings": {
@@ -28632,7 +28670,8 @@
         "fall",
         "fall-2026",
         "high-protein",
-        "portioned-2026-11-05-targets"
+        "portioned-2026-11-05-targets",
+        "sheet-pan"
       ],
       "equipment": "Cast iron or Loco flat-top, pot, sheet pan",
       "macro_strings": {
@@ -28705,11 +28744,14 @@
       "total": "2 hr 5 min",
       "spice_level": "None (Austin adds heat at the table)",
       "tags": [
+        "air-fryer",
         "butcherbox",
+        "chicken",
         "claude-built",
         "fall",
         "fall-2026",
         "game-day",
+        "grilled",
         "high-protein",
         "smoker"
       ],
@@ -28798,7 +28840,8 @@
         "glaze",
         "kid-friendly",
         "no-spice",
-        "sauce"
+        "sauce",
+        "vegetarian"
       ],
       "equipment": "Small saucepan, jar",
       "macro_strings": {
@@ -28968,13 +29011,15 @@
       "spice_level": "None (Austin adds hot sauce)",
       "tags": [
         "breakfast",
-        "eggs",
-        "high-protein",
-        "leftovers",
-        "house-style",
         "claude-built",
+        "egg",
+        "eggs",
         "fall-2026",
-        "portioned-2026-11-05-targets"
+        "high-protein",
+        "house-style",
+        "leftovers",
+        "portioned-2026-11-05-targets",
+        "vegetarian"
       ],
       "equipment": "Nonstick or cast-iron skillet, toaster",
       "macro_strings": {
@@ -29057,13 +29102,15 @@
         "batch-friendly",
         "breakfast",
         "claude-built",
+        "egg",
         "eggs",
         "fall-2026",
         "freezer-friendly",
         "grab-and-go",
         "high-protein",
         "meal-prep",
-        "portioned-2026-11-05-targets"
+        "portioned-2026-11-05-targets",
+        "sausage"
       ],
       "equipment": "Large nonstick skillet, Breville or oven, foil, gallon freezer bag or vacuum sealer",
       "macro_strings": {
@@ -29146,11 +29193,12 @@
       "total": "8 min",
       "spice_level": "None",
       "tags": [
-        "component",
         "batch-friendly",
+        "component",
         "fall-2026",
         "greek",
-        "high-protein"
+        "high-protein",
+        "vegetarian"
       ],
       "macro_strings": {
         "austin": null,
@@ -29210,10 +29258,11 @@
       "total": "5 min",
       "spice_level": "None",
       "tags": [
-        "component",
         "batch-friendly",
+        "component",
         "fall-2026",
-        "mediterranean"
+        "mediterranean",
+        "vegetarian"
       ],
       "macro_strings": {
         "austin": null,
@@ -29268,10 +29317,11 @@
       "total": "2 min",
       "spice_level": "None",
       "tags": [
-        "component",
         "batch-friendly",
+        "component",
         "fall-2026",
-        "japanese"
+        "japanese",
+        "vegetarian"
       ],
       "macro_strings": {
         "austin": null,
@@ -29317,11 +29367,14 @@
       "total": "20 min + 18 min roast",
       "spice_level": "None",
       "tags": [
-        "component",
         "batch-friendly",
+        "batch-protein",
+        "beef",
+        "component",
+        "egg",
         "fall-2026",
         "greek",
-        "batch-protein",
+        "lamb",
         "no-spice"
       ],
       "macro_strings": {
@@ -29408,10 +29461,10 @@
       "total": "5 min + 8 min cook",
       "spice_level": "None",
       "tags": [
-        "component",
         "batch-friendly",
-        "fall-2026",
-        "batch-protein"
+        "batch-protein",
+        "component",
+        "fall-2026"
       ],
       "macro_strings": {
         "austin": null,
@@ -29459,12 +29512,14 @@
       "total": "10 min + 40 min simmer",
       "spice_level": "None",
       "tags": [
-        "component",
         "batch-friendly",
-        "fall-2026",
-        "italian",
         "batch-protein",
-        "freezer-bank"
+        "beef",
+        "component",
+        "fall-2026",
+        "freezer-bank",
+        "italian",
+        "sausage"
       ],
       "macro_strings": {
         "austin": null,
@@ -29529,12 +29584,14 @@
       "cook": "fresh on prep day",
       "spice_level": "None (Austin adds Calabrian chili)",
       "tags": [
+        "beef",
         "claude-built",
         "fall-2026",
-        "high-protein",
-        "portioned-2026-11-05-targets",
         "greek",
+        "high-protein",
+        "lamb",
         "no-spice",
+        "portioned-2026-11-05-targets",
         "sunday-prep"
       ],
       "macro_strings": {
@@ -29631,13 +29688,15 @@
       "cook": "12 min",
       "spice_level": "Medium (hot marinara); Cameron's plate is cooled with cream",
       "tags": [
+        "beef",
         "claude-built",
         "fall-2026",
         "high-protein",
-        "portioned-2026-11-05-targets",
         "italian",
-        "workout-fuel",
-        "reheat"
+        "portioned-2026-11-05-targets",
+        "reheat",
+        "sausage",
+        "workout-fuel"
       ],
       "macro_strings": {
         "austin": "900 cal | 76g P | 34g F | 70g C",
@@ -29711,10 +29770,11 @@
         "claude-built",
         "fall-2026",
         "high-protein",
-        "portioned-2026-11-05-targets",
-        "mediterranean",
         "lunch-batch",
-        "no-spice"
+        "mediterranean",
+        "no-spice",
+        "portioned-2026-11-05-targets",
+        "vegetarian"
       ],
       "macro_strings": {
         "austin": "440 cal | 40g P | 20g F | 28g C",
@@ -29797,13 +29857,15 @@
       "cook": "15 min",
       "spice_level": "None (Austin adds chili)",
       "tags": [
+        "beef",
         "claude-built",
+        "egg",
         "fall-2026",
         "high-protein",
+        "no-spice",
         "portioned-2026-11-05-targets",
-        "thai",
         "quick",
-        "no-spice"
+        "thai"
       ],
       "macro_strings": {
         "austin": "910 cal | 72g P | 38g F | 82g C",
@@ -29883,14 +29945,15 @@
       "cook": "1 hr (mostly passive)",
       "spice_level": "None",
       "tags": [
+        "american-bbq",
         "claude-built",
         "fall-2026",
         "high-protein",
+        "no-spice",
         "portioned-2026-11-05-targets",
-        "american-bbq",
         "smoker",
-        "weekend",
-        "no-spice"
+        "vegetarian",
+        "weekend"
       ],
       "macro_strings": {
         "austin": "900 cal | 74g P | 46g F | 44g C",
@@ -29975,9 +30038,11 @@
       "total": "8 min + 35 min roast",
       "spice_level": "None",
       "tags": [
-        "component",
         "batch-friendly",
-        "fall-2026"
+        "component",
+        "fall-2026",
+        "vegan",
+        "vegetarian"
       ],
       "macro_strings": {
         "austin": null,
@@ -30029,9 +30094,10 @@
       "total": "4 min",
       "spice_level": "None",
       "tags": [
-        "component",
         "batch-friendly",
-        "fall-2026"
+        "component",
+        "fall-2026",
+        "vegetarian"
       ],
       "macro_strings": {
         "austin": null,
@@ -30090,14 +30156,16 @@
       "cook": "15 min",
       "spice_level": "None (Austin adds heat)",
       "tags": [
+        "beef",
         "claude-built",
+        "egg",
         "fall-2026",
         "high-protein",
-        "portioned-2026-11-05-targets",
+        "no-spice",
         "on-hand-only",
-        "thai",
+        "portioned-2026-11-05-targets",
         "quick",
-        "no-spice"
+        "thai"
       ],
       "macro_strings": {
         "austin": "910 cal | 72g P | 38g F | 84g C",
@@ -30180,13 +30248,15 @@
       "cook": "5 min",
       "spice_level": "None (Austin adds heat)",
       "tags": [
+        "beef",
         "claude-built",
         "fall-2026",
         "high-protein",
-        "portioned-2026-11-05-targets",
-        "on-hand-only",
         "italian",
-        "leftovers"
+        "leftovers",
+        "on-hand-only",
+        "portioned-2026-11-05-targets",
+        "sausage"
       ],
       "macro_strings": {
         "austin": "450 cal | 36g P | 18g F | 40g C",
@@ -30246,14 +30316,16 @@
       "cook": "5 min",
       "spice_level": "None (Austin adds heat)",
       "tags": [
+        "beef",
         "claude-built",
         "fall-2026",
-        "high-protein",
-        "portioned-2026-11-05-targets",
-        "on-hand-only",
         "greek",
+        "high-protein",
+        "lamb",
         "leftovers",
-        "no-spice"
+        "no-spice",
+        "on-hand-only",
+        "portioned-2026-11-05-targets"
       ],
       "macro_strings": {
         "austin": "450 cal | 38g P | 20g F | 30g C",
@@ -30765,6 +30837,7 @@
         "chicken",
         "fall-2026",
         "fall-dinners",
+        "grilled",
         "high-protein",
         "holiday",
         "imported",
@@ -30981,6 +31054,7 @@
         "nuts",
         "rd-week-139",
         "restaurant-dropout",
+        "sheet-pan",
         "snack",
         "topping",
         "vegetarian"
@@ -31067,7 +31141,8 @@
         "nov-2026",
         "rd-week-139",
         "restaurant-dropout",
-        "sauce"
+        "sauce",
+        "vegetarian"
       ],
       "equipment": "Small bowl, fork",
       "source": "Adapted from Restaurant Dropout Week 139 Holiday Menu",
@@ -31417,6 +31492,7 @@
         "fall-dinners",
         "holiday",
         "imported",
+        "no-cook",
         "nov-2026",
         "prep-ahead",
         "rd-week-139",
@@ -31475,6 +31551,171 @@
       },
       "retired": false,
       "added_date": "2026-11-15"
+    },
+    {
+      "id": "turkish-stuffed-cabbage-rolls",
+      "name": "Turkish Stuffed Cabbage Rolls (Kiymali Lahana Sarmasi)",
+      "cuisine": "Turkish",
+      "source_account": "@lezziz_ttatlar",
+      "source_url": "https://www.instagram.com/reel/DfzoN27q_Es/",
+      "added_date": "2026-12-03",
+      "meal_type": "dinner",
+      "prep": "~45 min",
+      "cook": "1 hr to 1 hr 45 min",
+      "total": "~2 hr 15 min",
+      "spice_level": "Mild",
+      "serving_note": "Makes roughly 30 rolls, about 6 servings. Macros are rough estimates, not yet measured. Serve with yogurt and a spoonful of the cooking sauce, as in the video.",
+      "tags": [
+        "beef",
+        "cabbage-rolls",
+        "comfort-food",
+        "fall",
+        "make-ahead",
+        "one-pot",
+        "sarma",
+        "stuffed",
+        "turkish"
+      ],
+      "equipment": "Large pot or Dutch oven with lid, heatproof plate, stockpot for blanching",
+      "macro_strings": {
+        "austin": "620 cal | 19g P | 25g F | 75g C",
+        "cameron": "500 cal | 15g P | 20g F | 60g C"
+      },
+      "macros": {
+        "austin": {
+          "cal": 620,
+          "p": 19,
+          "f": 25,
+          "c": 75
+        },
+        "cameron": {
+          "cal": 500,
+          "p": 15,
+          "f": 20,
+          "c": 60
+        }
+      },
+      "ingredients": [
+        {
+          "name": "FOR THE ROLLS",
+          "qty": null
+        },
+        {
+          "name": "Green cabbage",
+          "qty": "1 large head"
+        },
+        {
+          "name": "Rice, rinsed and drained",
+          "qty": "3 cups"
+        },
+        {
+          "name": "Ground beef",
+          "qty": "300 g (about 10 oz)"
+        },
+        {
+          "name": "Onions, finely chopped",
+          "qty": "3"
+        },
+        {
+          "name": "Tomatoes, grated",
+          "qty": "2"
+        },
+        {
+          "name": "Red pepper paste (biber salcasi)",
+          "qty": "1 tbsp"
+        },
+        {
+          "name": "Tomato paste",
+          "qty": "1 tbsp"
+        },
+        {
+          "name": "Garlic, minced",
+          "qty": "2 cloves"
+        },
+        {
+          "name": "Flat-leaf parsley, finely chopped",
+          "qty": "1 small bunch"
+        },
+        {
+          "name": "Salt",
+          "qty": "1 tsp"
+        },
+        {
+          "name": "Black pepper",
+          "qty": "1 tsp"
+        },
+        {
+          "name": "Sumac",
+          "qty": "1 tsp"
+        },
+        {
+          "name": "Dried mint",
+          "qty": "2 tsp"
+        },
+        {
+          "name": "Olive oil",
+          "qty": "1/4 cup"
+        },
+        {
+          "name": "FOR THE SAUCE",
+          "qty": null
+        },
+        {
+          "name": "Tomato paste",
+          "qty": "1 tbsp"
+        },
+        {
+          "name": "Water",
+          "qty": "2 cups"
+        },
+        {
+          "name": "Olive oil",
+          "qty": "1/4 cup"
+        },
+        {
+          "name": "Salt",
+          "qty": "1 tsp"
+        },
+        {
+          "name": "Black pepper",
+          "qty": "1 tsp"
+        },
+        {
+          "name": "Dried mint",
+          "qty": "1 tsp"
+        },
+        {
+          "name": "TO SERVE",
+          "qty": null
+        },
+        {
+          "name": "Plain yogurt",
+          "qty": "for serving"
+        }
+      ],
+      "instructions": [
+        "Prep the leaves: cut the cabbage into slabs and separate the leaves. Blanch them in a large pot of boiling water until soft and pliable, then drain. Trim any thick ribs and cut the larger leaves down to rolling size.",
+        "Make the filling: mix the rice, ground beef, onion, grated tomato, pepper paste, tomato paste, garlic, parsley, salt, black pepper, sumac, mint, and olive oil until evenly combined. The filling goes in raw; it cooks through in the pot.",
+        "Roll: lay a leaf flat, add a spoonful of filling near the base, fold in the sides, and roll up snugly. Repeat with the remaining leaves and filling.",
+        "Assemble the pot: line the bottom of a wide pot or Dutch oven with leftover or torn cabbage leaves. Pack the rolls in seam-side down, snug against each other.",
+        "Sauce and cook: whisk the tomato paste, water, olive oil, salt, black pepper, and mint, and pour it over the rolls. Set a heatproof plate upside down on top of the rolls, cover, and simmer on the lowest heat for 1 hour to 1 hour 45 minutes, until the rice is tender.",
+        "Serve: spoon the rolls onto plates with some of their sauce and a generous dollop of yogurt."
+      ],
+      "batch_note": "The plate on top is not optional, it keeps the rolls from unrolling and bobbing in the sauce. Leftovers keep well and reheat gently in their sauce; the rolls taste even better the next day.",
+      "cameron_note": "Mild as written: the only warmth is black pepper and mint. If the pepper paste is a hot one, swap in sweet pepper paste or extra tomato paste for hers.",
+      "seasonal_note": "Cabbage-season comfort food, best in fall and winter.",
+      "history": {
+        "first_used": null,
+        "last_used": null,
+        "times_made": 0,
+        "ratings": [],
+        "avg_rating": {
+          "austin": null,
+          "cameron": null,
+          "combined": null
+        }
+      },
+      "retired": false
     }
   ]
 }
