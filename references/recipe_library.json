@@ -31932,7 +31932,7 @@
     },
     {
       "id": "mild-beef-black-bean-chili-big-batch",
-      "name": "Big-Batch Mild Beef & Black Bean Chili",
+      "name": "Mild Beef & Black Bean Chili (1 lb batch)",
       "cuisine": "American",
       "meal_type": "dinner",
       "added_date": "2026-12-06",
@@ -31955,28 +31955,28 @@
       ],
       "equipment": "Le Creuset or large Dutch oven",
       "macro_strings": {
-        "austin": "900 cal | 76g P | 34g F | 72g C",
-        "cameron": "595 cal | 50g P | 22g F | 46g C"
+        "austin": "890 cal | 74g P | 30g F | 74g C",
+        "cameron": "545 cal | 44g P | 18g F | 46g C"
       },
       "macros": {
         "austin": {
-          "cal": 900,
-          "p": 76,
-          "f": 34,
-          "c": 72
+          "cal": 890,
+          "p": 74,
+          "f": 30,
+          "c": 74
         },
         "cameron": {
-          "cal": 595,
-          "p": 50,
-          "f": 22,
+          "cal": 545,
+          "p": 44,
+          "f": 18,
           "c": 46
         }
       },
-      "serving_note": "Makes ~11 cups. ~290 cal / 23g P per cup.",
+      "serving_note": "Makes ~8 1/2 cups. ~260 cal / 20g P per cup.",
       "ingredients": [
         {
-          "name": "Ground beef (ButcherBox, on hand), thawed",
-          "qty": "2 lb"
+          "name": "Ground beef 90/10 (ButcherBox, on hand), thawed",
+          "qty": "1 lb"
         },
         {
           "name": "Yellow onions, diced",
@@ -32057,11 +32057,11 @@
         "Stir in chili powder, cumin, smoked paprika, oregano and cinnamon; toast 1 minute.",
         "Add both tomatoes, both beans, broth and brown sugar. Bring to a boil, then simmer partly covered 40-45 minutes, stirring now and then.",
         "Season with salt and pepper. Keep the pot mild: Austin heats his own bowl.",
-        "Portion: Sunday dinner, 3 Austin lunch containers (1 1/4 cups each) for Mon-Wed, 1 more frozen for Friday, and ~1 1/2 cups for Austin's eggs."
+        "Portion: Sunday dinner (Austin 2 3/4 cups, Cameron 1 3/4) and 3 Austin lunch containers (1 1/4 cups + 1/2 cup rice) for Mon-Wed."
       ],
-      "batch_note": "Keeps 4 days in the fridge, 3 months frozen. Freeze Friday's lunch portion on Sunday and pull it Thursday night.",
-      "cameron_note": "1 3/4 cups, 1/4 cup Greek yogurt, a little Gruyere, scallions. Mild pot, no added heat.",
-      "austin_note": "Dinner: 2 1/2 cups + 1/2 cup Greek yogurt + 1 oz Gruyere + jalapeno. Lunch: 1 1/4 cups + 1/2 cup yogurt (~425 cal, 40g P).",
+      "batch_note": "Keeps 4 days in the fridge, 3 months frozen. The other pound of ground beef goes to Saturday's smash burger tacos.",
+      "cameron_note": "1 3/4 cups, 1/4 cup Greek yogurt, 1/2 oz Gruyere, scallions. Mild pot, no added heat.",
+      "austin_note": "Dinner: 2 3/4 cups + 1/2 cup Greek yogurt + 1 oz Gruyere + jalapeno. Lunch: 1 1/4 cups + 1/2 cup rice + 1/2 cup yogurt (~490 cal, 38g P).",
       "history": {
         "first_used": "2026-12-06",
         "last_used": "2026-12-06",
@@ -32701,7 +32701,7 @@
         "Shred, discard fat, and toss with a little of the juices. Serve with slaw, sweet potato and BBQ sauce on the side.",
         "Vacuum seal the leftovers in 7-8 oz portions and label them for week 2."
       ],
-      "batch_note": "The leftovers are week 2's protein bank: ~20 oz pulled pork = 2-3 meals.",
+      "batch_note": "The leftovers are week 2's protein bank: ~20 oz pulled pork = 2-3 meals. Smoker out of commission Dec 2026: crock pot on low 9-10 hr with 1/2 cup broth works.",
       "cameron_note": "6 oz pulled pork, 1 tbsp sauce, 1 cup slaw, half a small sweet potato.",
       "austin_note": "9 oz pulled pork (lean pieces), 2 tbsp sauce, 1 cup slaw, 5 oz sweet potato.",
       "history": {
@@ -32885,6 +32885,283 @@
         "Strain through a fine sieve, pressing on the pulp (or skip straining for more fiber).",
         "Shake before drinking."
       ],
+      "history": {
+        "first_used": "2026-12-06",
+        "last_used": "2026-12-06",
+        "times_made": 0,
+        "ratings": [],
+        "avg_rating": {
+          "austin": null,
+          "cameron": null,
+          "combined": null
+        }
+      },
+      "retired": false
+    },
+    {
+      "id": "smash-burger-tacos-air-fryer-fries",
+      "name": "Smash Burger Tacos with Air-Fryer Fries",
+      "cuisine": "American",
+      "meal_type": "dinner",
+      "added_date": "2026-12-06",
+      "source_account": "Above Kitch (Claude)",
+      "prep": "10 min",
+      "cook": "20 min",
+      "total": "30 min",
+      "spice_level": "None (Austin adds hot sauce or jalapeno)",
+      "tags": [
+        "air-fryer",
+        "beef",
+        "butcherbox",
+        "claude-built",
+        "flat-top",
+        "fun-night",
+        "griddle",
+        "high-protein",
+        "quick",
+        "winter-2026"
+      ],
+      "equipment": "Loco flat-top griddle (or cast iron), air fryer, burger press or stiff spatula",
+      "macro_strings": {
+        "austin": "1000 cal | 69g P | 46g F | 80g C",
+        "cameron": "650 cal | 49g P | 30g F | 46g C"
+      },
+      "macros": {
+        "austin": {
+          "cal": 1000,
+          "p": 69,
+          "f": 46,
+          "c": 80
+        },
+        "cameron": {
+          "cal": 650,
+          "p": 49,
+          "f": 30,
+          "c": 46
+        }
+      },
+      "serving_note": "1 lb beef = 8 thin smash tacos (Austin 3 big ones with more beef, Cameron 2).",
+      "ingredients": [
+        {
+          "name": "Ground beef 90/10 (on hand), thawed",
+          "qty": "1 lb (Austin ~9.5 oz, Cameron ~6.5 oz)"
+        },
+        {
+          "name": "Street-size flour tortillas",
+          "qty": "5-6"
+        },
+        {
+          "name": "Yellow onion, paper-thin",
+          "qty": "1/2"
+        },
+        {
+          "name": "Sliced cheddar",
+          "qty": "4 slices"
+        },
+        {
+          "name": "Romaine heart, shredded",
+          "qty": "1"
+        },
+        {
+          "name": "Dill pickle chips",
+          "qty": "1/2 cup"
+        },
+        {
+          "name": "Pickled red onion (component)",
+          "qty": "to top"
+        },
+        {
+          "name": "Burger sauce: Greek yogurt, BBQ sauce, Dijon, pickle brine, garlic powder",
+          "qty": "1/4 cup + 1 tbsp + 1 tsp + 1 tsp + pinch"
+        },
+        {
+          "name": "Russet potatoes, 1/4-inch fries",
+          "qty": "~1 lb (Austin 4 oz, Cameron 2 oz cooked weight; extra = Sun)"
+        },
+        {
+          "name": "Olive oil",
+          "qty": "1 1/2 tsp"
+        },
+        {
+          "name": "Salt, pepper, smoked paprika",
+          "qty": "to taste"
+        }
+      ],
+      "instructions": [
+        "Fries first: toss the cut potatoes with oil, salt and smoked paprika; air fry at 400F for 18-20 minutes, shaking twice.",
+        "Heat the flat-top to high. Divide the beef into balls (5 bigger ones for Austin's 3 tacos plus Cameron's 2) and season with salt and pepper.",
+        "Press a ball onto each tortilla in a thin layer, topping with a few onion slices.",
+        "Put tortillas beef-side down on the griddle, smash flat, and cook 2-3 minutes until crusty. Flip, add cheese, and cook 1 minute until the tortilla crisps.",
+        "Fold and top with shredded romaine, pickles, pickled onion and burger sauce."
+      ],
+      "batch_note": "Pull the second pound of ground beef Friday night. Mix the sauce in a minute.",
+      "cameron_note": "2 tacos (~6.5 oz beef), a small handful of fries, plenty of sauce and pickles.",
+      "austin_note": "3 loaded tacos (~9.5 oz beef), 4 oz fries, hot sauce.",
+      "history": {
+        "first_used": "2026-12-06",
+        "last_used": "2026-12-06",
+        "times_made": 0,
+        "ratings": [],
+        "avg_rating": {
+          "austin": null,
+          "cameron": null,
+          "combined": null
+        }
+      },
+      "retired": false
+    },
+    {
+      "id": "thai-chicken-rice-lunch-boxes",
+      "name": "Thai Coconut-Lime Chicken & Rice Lunch Boxes",
+      "cuisine": "Thai",
+      "meal_type": "lunch",
+      "added_date": "2026-12-06",
+      "source_account": "Above Kitch (Claude)",
+      "prep": "10 min",
+      "cook": "0",
+      "total": "10 min (Tuesday after dinner)",
+      "spice_level": "None (Austin adds sriracha)",
+      "tags": [
+        "chicken",
+        "claude-built",
+        "grab-and-go",
+        "high-protein",
+        "leftovers",
+        "meal-prep",
+        "winter-2026"
+      ],
+      "equipment": "4 lunch containers",
+      "macro_strings": {
+        "austin": "485 cal | 52g P | 18g F | 30g C",
+        "cameron": "285 cal | 28g P | 10g F | 22g C"
+      },
+      "macros": {
+        "austin": {
+          "cal": 485,
+          "p": 52,
+          "f": 18,
+          "c": 30
+        },
+        "cameron": {
+          "cal": 285,
+          "p": 28,
+          "f": 10,
+          "c": 22
+        }
+      },
+      "ingredients": [
+        {
+          "name": "Roast coconut-lime chicken thighs (Tuesday's extra 5)",
+          "qty": "Austin 2, Cameron 1 per box"
+        },
+        {
+          "name": "Jasmine rice (Sunday batch)",
+          "qty": "Austin 1/2 cup, Cameron 1/3 cup"
+        },
+        {
+          "name": "English cucumber, sliced, in rice vinegar + sesame oil",
+          "qty": "1/4 per box"
+        },
+        {
+          "name": "Cilantro, scallions, lime wedge",
+          "qty": "to finish"
+        },
+        {
+          "name": "Pan juices from the chicken",
+          "qty": "1 tbsp per box"
+        }
+      ],
+      "instructions": [
+        "After Tuesday dinner, pull the meat off the 5 extra thighs and drop the skin.",
+        "Pack rice, chicken and a spoon of pan juices; put cucumbers in a small separate cup.",
+        "Microwave the chicken and rice 90 seconds, then add cucumbers, herbs and lime. Also fine cold."
+      ],
+      "batch_note": "4 boxes: Cameron Wed/Thu/Fri, Austin Thu. Keeps 4 days.",
+      "cameron_note": "1 thigh, 1/3 cup rice, cucumbers, lime.",
+      "history": {
+        "first_used": "2026-12-06",
+        "last_used": "2026-12-06",
+        "times_made": 0,
+        "ratings": [],
+        "avg_rating": {
+          "austin": null,
+          "cameron": null,
+          "combined": null
+        }
+      },
+      "retired": false
+    },
+    {
+      "id": "gruyere-tuna-melts-sourdough",
+      "name": "Gruyere Tuna Melts on Sourdough",
+      "cuisine": "American",
+      "meal_type": "lunch",
+      "added_date": "2026-12-06",
+      "source_account": "Above Kitch (Claude)",
+      "prep": "5 min",
+      "cook": "6 min",
+      "total": "11 min",
+      "spice_level": "None (Austin adds hot sauce)",
+      "tags": [
+        "budget",
+        "claude-built",
+        "high-protein",
+        "pantry",
+        "quick",
+        "tuna",
+        "winter-2026"
+      ],
+      "equipment": "Breville (broil) or air fryer",
+      "macro_strings": {
+        "austin": "430 cal | 53g P | 14g F | 24g C",
+        "cameron": "310 cal | 35g P | 10g F | 20g C"
+      },
+      "macros": {
+        "austin": {
+          "cal": 430,
+          "p": 53,
+          "f": 14,
+          "c": 24
+        },
+        "cameron": {
+          "cal": 310,
+          "p": 35,
+          "f": 10,
+          "c": 20
+        }
+      },
+      "ingredients": [
+        {
+          "name": "Wild tuna, 5 oz cans",
+          "qty": "Austin 1 1/2, Cameron 1"
+        },
+        {
+          "name": "Greek yogurt + Dijon",
+          "qty": "2 tbsp + 1 tsp"
+        },
+        {
+          "name": "Pickled red onion + dill pickle, chopped",
+          "qty": "2 tbsp"
+        },
+        {
+          "name": "Lemon juice + black pepper",
+          "qty": "squeeze"
+        },
+        {
+          "name": "Sourdough",
+          "qty": "1 slice each"
+        },
+        {
+          "name": "Gruyere, grated",
+          "qty": "Austin 1 oz, Cameron 1/2 oz"
+        }
+      ],
+      "instructions": [
+        "Mix the drained tuna with yogurt, Dijon, pickles, lemon and pepper.",
+        "Toast the sourdough lightly, pile the tuna on, top with Gruyere.",
+        "Broil or air fry at 400F for 4-5 minutes until bubbly."
+      ],
+      "cameron_note": "1 can tuna, 1 slice, 1/2 oz Gruyere.",
       "history": {
         "first_used": "2026-12-06",
         "last_used": "2026-12-06",

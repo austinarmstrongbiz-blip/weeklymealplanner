@@ -2,15 +2,14 @@
   "week_date": "2026-12-06",
   "week_start": "December 6",
   "week_end": "December 12, 2026",
-  "note": "Week 1 of the Dec 6–19 cycle, for today's Whole Foods pickup. Everything after the protein line is cheap filler: the freezer covers all 7 dinners. Items tagged 'week 2' are sturdy produce for the tentative Dec 13 plan; skip them if you'd rather shop again next weekend.",
+  "note": "Week 1 of the Dec 6–19 cycle, for today's Whole Foods pickup. The freezer covers all 7 dinners. Items tagged 'week 2' are sturdy produce for the tentative Dec 13 plan; skip them if you'd rather shop again next weekend.",
   "skipped_on_hand": [
     "Ground beef 2 lb",
-    "Pork butt 4 lb",
     "NY strip steaks ×2",
-    "Bone-in chicken thighs 3 lb (+2)",
+    "Bone-in chicken thighs 3 lb + 2",
     "Atlantic salmon 2 lb",
     "Tilapia 2 lb",
-    "Beef top sirloin cap + shoulder roast (week 2)",
+    "Pork butt, top sirloin cap, shoulder roast (week 2)",
     "Tuna (6 of 9 cans)",
     "Black beans",
     "Cannellini",
@@ -26,14 +25,14 @@
     "Granola",
     "Sushi rice",
     "Arborio rice (week 2)",
-    "Jasmine rice, couscous, chickpeas, broth, spices (pantry)"
+    "Jasmine rice, couscous, chickpeas, broth, spices, BBQ sauce, Dijon (pantry)"
   ],
   "categories": {
     "Produce": [
       {
         "name": "Yellow onions",
-        "qty": "3",
-        "for": "Chili (2) + week 2 pot roast",
+        "qty": "4",
+        "for": "Chili (2), smash tacos (1), week 2 pot roast",
         "use_window": "late"
       },
       {
@@ -57,7 +56,7 @@
       {
         "name": "Jalapeños",
         "qty": "2",
-        "for": "Austin's chili + eggs (Austin only)",
+        "for": "Austin only: chili, eggs, tacos",
         "use_window": "mid"
       },
       {
@@ -69,7 +68,7 @@
       {
         "name": "Cilantro",
         "qty": "1 bunch",
-        "for": "Chili topping, Thai marinade + garnish",
+        "for": "Chili topping, Thai marinade, lunch boxes",
         "use_window": "early"
       },
       {
@@ -91,9 +90,15 @@
         "use_window": "early"
       },
       {
+        "name": "Romaine heart",
+        "qty": "1",
+        "for": "Smash tacos",
+        "use_window": "mid"
+      },
+      {
         "name": "English cucumbers",
         "qty": "3",
-        "for": "Tuna base, Thai salad, Thu, Fri",
+        "for": "Tuna base, Thai salad + lunch boxes, Thu, Fri",
         "use_window": "mid"
       },
       {
@@ -105,7 +110,7 @@
       {
         "name": "Lemons",
         "qty": "4",
-        "for": "Tuna base, herb yogurt, Mon, Wed, Thu, shots",
+        "for": "Tuna, herb yogurt, Mon, Wed, Thu, shots",
         "use_window": "late"
       },
       {
@@ -127,9 +132,9 @@
         "use_window": "mid"
       },
       {
-        "name": "Avocados (firm)",
-        "qty": "2",
-        "for": "Cameron only: weekend breakfasts, Thu + Fri dinner",
+        "name": "Avocados",
+        "qty": "2 (1 ripe, 1 firm)",
+        "for": "Cameron only: Sun breakfast, Thu + Fri dinner",
         "use_window": "mid"
       },
       {
@@ -139,27 +144,15 @@
         "use_window": "late"
       },
       {
-        "name": "Sweet potatoes",
-        "qty": "2 medium",
-        "for": "Sat pulled pork",
+        "name": "Russet potatoes",
+        "qty": "2 (~1 lb)",
+        "for": "Sat air-fryer fries",
         "use_window": "late"
       },
       {
         "name": "Carrots",
         "qty": "2 lb bag",
-        "for": "Shots (4), Sat slaw (1), week 2 pot roast",
-        "use_window": "late"
-      },
-      {
-        "name": "Green cabbage",
-        "qty": "1 small head",
-        "for": "Sat slaw + week 2",
-        "use_window": "late"
-      },
-      {
-        "name": "Apple (Honeycrisp or Granny Smith)",
-        "qty": "1",
-        "for": "Sat slaw",
+        "for": "Shots (4), week 2 pot roast",
         "use_window": "late"
       },
       {
@@ -173,26 +166,41 @@
       {
         "name": "Wild tuna, 5 oz cans",
         "qty": "3",
-        "for": "Tops up the 6 on hand: Sun + Sat lunches"
+        "for": "Tops up the 6 on hand: Sat tuna melts"
       }
     ],
     "Dairy & Eggs": [
       {
         "name": "Eggs",
-        "qty": "2½ dozen (18-ct + 12-ct)",
-        "for": "Austin 3/day, Cameron's weekend eggs, Fri jammy eggs"
+        "qty": "2 dozen",
+        "for": "Austin 3/day, Cameron Sun, Fri jammy eggs"
+      },
+      {
+        "name": "Liquid egg whites",
+        "qty": "1 carton (32 oz)",
+        "for": "Austin's breakfasts (½ cup most mornings)"
       },
       {
         "name": "Plain nonfat Greek yogurt",
         "qty": "2 × 32 oz",
-        "for": "Chia cups, herb yogurt, chili topping, Austin's weekend breakfasts, slaw"
+        "for": "Chia cups, herb yogurt, chili topping, burger sauce, tuna melts"
+      },
+      {
+        "name": "Sliced cheddar",
+        "qty": "8 oz",
+        "for": "Smash tacos (rest for week 2)"
       }
     ],
     "Grains & Dry Goods": [
       {
         "name": "Sourdough loaf",
         "qty": "1",
-        "for": "Breakfast toast all week"
+        "for": "Breakfast toast + Sat tuna melts"
+      },
+      {
+        "name": "Street-size flour tortillas",
+        "qty": "1 pack (10–12)",
+        "for": "Smash tacos"
       }
     ],
     "Canned & Jarred": [
@@ -215,14 +223,13 @@
         "name": "Tomato paste",
         "qty": "1 small can or tube",
         "for": "Chili"
+      },
+      {
+        "name": "Dill pickle chips",
+        "qty": "1 jar",
+        "for": "Smash tacos, tuna melts"
       }
     ],
-    "Pantry / Other": [
-      {
-        "name": "Smoker wood (apple or cherry)",
-        "qty": "1 bag, only if you're out",
-        "for": "Sat pork butt"
-      }
-    ]
+    "Pantry / Other": []
   }
 }

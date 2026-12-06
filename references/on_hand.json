@@ -110,7 +110,7 @@
         "Korean beef bowls"
       ],
       "source_verified": "voice inventory 2026-11-15",
-      "reserved_for": "Dec 6 plan: big-batch chili (Sun, cold-water thaw)"
+      "reserved_for": "Dec 6 plan: 1 lb chili (Sun), 1 lb smash burger tacos (Sat, pull Fri night)"
     },
     {
       "id": "bb-flat-iron",
@@ -272,7 +272,7 @@
         "roast or smoke for Cameron (1 thigh ≈ 1 dinner)"
       ],
       "source_verified": "voice inventory 2026-11-15",
-      "reserved_for": "Week 2 (Dec 13)"
+      "reserved_for": "Dec 6 plan: roasted with the 3 lb pack Tue → lunch boxes"
     },
     {
       "id": "frz-pepper-blend",
@@ -420,7 +420,7 @@
       "status": "on_hand",
       "source": "Dec 6 inventory",
       "thaw": "Fridge, ~2 days",
-      "reserved_for": "Dec 6 plan: Tue Thai thighs + Thu/Fri lunches (pulled Sun)"
+      "reserved_for": "Dec 6 plan: Tue Thai thighs + Wed–Fri lunch boxes (pulled Sun)"
     },
     {
       "id": "frz-pork-butt",
@@ -429,7 +429,7 @@
       "status": "on_hand",
       "source": "Dec 6 inventory",
       "thaw": "Fridge, ~4 days",
-      "reserved_for": "Dec 6 plan: smoked Sat (pulled Sun); leftovers vacuum sealed for week 2"
+      "reserved_for": "Week 2 (Dec 13): crock-pot (smoker out of commission). Keep frozen."
     },
     {
       "id": "frz-atlantic-salmon",
@@ -783,7 +783,7 @@
         "poke-style rice bowl"
       ],
       "source_verified": "voice inventory 2026-11-15",
-      "reserved_for": "Dec 6 plan: Sun lunch, Cameron Mon-Thu, Sat lunch"
+      "reserved_for": "Dec 6 plan: Sun lunch, Cameron Mon–Tue, Austin Fri, Sat tuna melts"
     },
     {
       "id": "pa-coconut-milk",

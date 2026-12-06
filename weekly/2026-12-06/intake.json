@@ -10,7 +10,7 @@
     "avoid": [],
     "notes": "Nothing to repeat or drop. No plans were made for Nov 22 or Nov 29."
   },
-  "cravings": "Chili, made today, to eat through the week. Cameron always likes Mediterranean or Thai.",
+  "cravings": "Chili today, eaten through the week. Smash burger tacos and fries one night (1 lb ground beef). Cameron always likes Mediterranean or Thai.",
   "protein_rotation": {
     "increase": [],
     "reduce": [],
@@ -55,5 +55,8 @@
   },
   "cameron_answers": "None.",
   "shopping": "Amazon Whole Foods pickup today (Sunday). Save as much money as possible; eat at home every night.",
-  "generated_by": "claude (scheduled Friday run, answered Sunday Dec 6)"
+  "generated_by": "claude (scheduled Friday run, answered Sunday Dec 6)",
+  "revisions": [
+    "Dec 6 follow-up: smoker is out of commission, so no smoked pulled pork. Tuna salad shouldn't be every day; add a second lunch. Add smash burger tacos + fries one night with 1 lb ground beef. Start date is today, Sunday Dec 6."
+  ]
 }
