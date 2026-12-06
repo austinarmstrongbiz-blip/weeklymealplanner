@@ -1,0 +1,891 @@
+{
+  "week_date": "2026-12-06",
+  "week_start": "December 6",
+  "week_end": "December 12, 2026",
+  "season": "Early Winter — Pittsburgh",
+  "city": "Pittsburgh, PA",
+  "source": "Friday scheduled run; intake answered Sunday Dec 6 with a full inventory walkthrough. Built freezer-first from that inventory plus one Whole Foods pickup today. Austin asked for chili today; Cameron leans Mediterranean/Thai.",
+  "cycle": {
+    "id": "2026-12-06",
+    "week": 1
+  },
+  "targets": {
+    "austin": "~1800 (1750–1900), 150g+. Big workout Wednesday: +300–400 cal at dinner.",
+    "cameron": "1200–1300, 90–100g. No spice."
+  },
+  "seasonal_heroes": [
+    "Oranges",
+    "Cabbage",
+    "Apples",
+    "Sweet potatoes",
+    "Carrots"
+  ],
+  "cuisine_rotation": [
+    "American",
+    "Greek",
+    "Thai",
+    "Italian",
+    "Mediterranean",
+    "Japanese",
+    "American BBQ"
+  ],
+  "eat_out": [],
+  "workout_days": [
+    "Wednesday"
+  ],
+  "restaurant_dropout": [],
+  "ingredient_overlap": "Cucumbers ×3 → tuna base, Thai cucumber salad (Tue + Thu/Fri lunches), Thu couscous, Fri sesame cucumbers. Cilantro → chili, Thai marinade + garnish. Parsley → tuna base, herb yogurt, Thu tilapia. Lemons → tuna base, herb yogurt, Mon salmon, Wed gnocchi, Thu tilapia, shots. Broccoli → Tue + Fri. Spinach → Wed gnocchi, Thu couscous, eggs. Greek yogurt → chia cups, herb yogurt, chili topping, Austin's weekend breakfasts, slaw dressing. Oranges → chia cups + shots. Carrots → shots, Sat slaw, week 2 pot roast. Cabbage → Sat slaw + week 2. Coconut milk → marinade (2x, half frozen for week 2). Feta → tuna base, Mon salmon, Thu tilapia. Gruyère → chili + Wed gnocchi.",
+  "flexible_order": "Mon salmon and Tue chicken are fixed (thawed). Wed steak can slide to Thu if needed; tilapia then moves to Fri and salmon to Sat lunch/dinner. Saturday's smoke can move to Sunday Dec 13 (pork keeps until then, thawed Thursday).",
+  "assumptions": [
+    "Eggs, sourdough, butter-free cooking: no eggs or bread were in the inventory, so both are on the grocery list. Everything is cooked in olive oil.",
+    "Salmon '2 lb' covers ~17 oz Monday and ~16 oz Friday. If it's short, Austin adds an egg.",
+    "NY strips are ~10–12 oz each; any leftover goes on Austin's Thu/Fri eggs.",
+    "Gnocchi package is ~1 lb (shelf-stable).",
+    "Greek yogurt: the week uses ~9 cups, so 2 × 32 oz tubs are on the list on top of what's open.",
+    "Tuna: 9 cans needed (Sun lunch for both, Cameron Mon–Thu, Sat for both); 6 on hand, buying 3.",
+    "Pantry staples (rice, couscous, chickpeas, broth, spices, soy/fish sauce, honey, red wine vinegar, BBQ sauce, pita, tahini, Dijon) assumed stocked, per 'most pantry items I have'.",
+    "Smoker wood: check supply. No smoker? Crock pot on low 9–10 hr with ½ cup broth works too."
+  ],
+  "days": [
+    {
+      "day": "Sunday",
+      "cuisine": "American",
+      "breakfast": {
+        "recipe_id": "house-breakfast-eggs-sourdough-leftover-protein",
+        "austin": {
+          "cal": 485,
+          "p": 42
+        },
+        "austin_note": "3 eggs, 1 slice sourdough, 3/4 cup Greek yogurt with a date (no leftovers yet), hot sauce.",
+        "cameron": {
+          "cal": 380,
+          "p": 17
+        },
+        "cameron_note": "2 eggs, 1 slice sourdough, 1/2 avocado."
+      },
+      "lunch": {
+        "recipe_id": "mediterranean-tuna-white-bean-crackers",
+        "austin": {
+          "cal": 440,
+          "p": 45
+        },
+        "austin_note": "1 1/2 cans tuna over the fresh base, 1/2 pita.",
+        "cameron": {
+          "cal": 285,
+          "p": 30
+        },
+        "cameron_note": "1 can tuna + 1/2 cup base, 1/2 pita."
+      },
+      "dinner": {
+        "recipe_id": "mild-beef-black-bean-chili-big-batch",
+        "austin": {
+          "cal": 900,
+          "p": 76
+        },
+        "austin_note": "2 1/2 cups chili, 1/2 cup Greek yogurt, 1 oz Gruyere, jalapeno, hot sauce.",
+        "cameron": {
+          "cal": 595,
+          "p": 50
+        },
+        "cameron_note": "1 3/4 cups chili, 1/4 cup Greek yogurt, a little Gruyere, scallions."
+      },
+      "note": "Prep day, right after the Whole Foods pickup. Dinner is the chili straight off the stove.",
+      "austin_total": {
+        "cal": 1825,
+        "p": 163
+      },
+      "cameron_total": {
+        "cal": 1260,
+        "p": 97
+      }
+    },
+    {
+      "day": "Monday",
+      "cuisine": "Greek",
+      "breakfast": {
+        "recipe_id": "house-breakfast-eggs-sourdough-leftover-protein",
+        "austin": {
+          "cal": 530,
+          "p": 36
+        },
+        "austin_note": "3 eggs, sourdough, 1/2 cup chili on top, herb yogurt + jalapeno.",
+        "cameron": {
+          "cal": 325,
+          "p": 22
+        },
+        "cameron_note": "Orange-date chia yogurt cup + 2 tbsp granola (grab-and-go). Or her egg, sourdough and 1/2 avocado on a slow morning.",
+        "cameron_recipe_id": "orange-date-chia-yogurt-cups"
+      },
+      "lunch": {
+        "recipe_id": "mediterranean-tuna-white-bean-crackers",
+        "austin": {
+          "cal": 425,
+          "p": 40
+        },
+        "austin_note": "Chili lunch: 1 1/4 cups + 1/2 cup Greek yogurt.",
+        "cameron": {
+          "cal": 285,
+          "p": 30
+        },
+        "cameron_note": "Tuna base container + 1 can tuna, 1/2 pita.",
+        "austin_recipe_id": "mild-beef-black-bean-chili-big-batch"
+      },
+      "dinner": {
+        "recipe_id": "greek-sheet-pan-salmon-feta-potatoes",
+        "austin": {
+          "cal": 940,
+          "p": 75
+        },
+        "austin_note": "~11 oz salmon, 5 oz potatoes, 1/2 oz feta, 1/4 cup herb yogurt.",
+        "cameron": {
+          "cal": 645,
+          "p": 50
+        },
+        "cameron_note": "6 oz salmon, 4 oz potatoes, 1/3 cup chickpeas roasted in the pan, 1/2 oz feta, 1/4 cup herb yogurt."
+      },
+      "note": "30-minute sheet pan. Salmon was pulled Sunday. Tonight: thighs into the marinade, NY strips to the fridge.",
+      "austin_total": {
+        "cal": 1895,
+        "p": 151
+      },
+      "cameron_total": {
+        "cal": 1255,
+        "p": 102
+      }
+    },
+    {
+      "day": "Tuesday",
+      "cuisine": "Thai",
+      "breakfast": {
+        "recipe_id": "house-breakfast-eggs-sourdough-leftover-protein",
+        "austin": {
+          "cal": 530,
+          "p": 36
+        },
+        "austin_note": "3 eggs, sourdough, 1/2 cup chili, herb yogurt + hot sauce.",
+        "cameron": {
+          "cal": 325,
+          "p": 22
+        },
+        "cameron_note": "Orange-date chia yogurt cup + 2 tbsp granola (grab-and-go). Or her egg, sourdough and 1/2 avocado on a slow morning.",
+        "cameron_recipe_id": "orange-date-chia-yogurt-cups"
+      },
+      "lunch": {
+        "recipe_id": "mediterranean-tuna-white-bean-crackers",
+        "austin": {
+          "cal": 425,
+          "p": 40
+        },
+        "austin_note": "Chili lunch: 1 1/4 cups + 1/2 cup Greek yogurt.",
+        "cameron": {
+          "cal": 285,
+          "p": 30
+        },
+        "cameron_note": "Tuna base + 1 can tuna, 1/2 pita.",
+        "austin_recipe_id": "mild-beef-black-bean-chili-big-batch"
+      },
+      "dinner": {
+        "recipe_id": "thai-coconut-lime-roast-chicken-thighs",
+        "austin": {
+          "cal": 850,
+          "p": 82
+        },
+        "austin_note": "3 thighs, 3/4 cup rice, broccoli, cucumber salad, sriracha.",
+        "cameron": {
+          "cal": 600,
+          "p": 55
+        },
+        "cameron_note": "2 thighs (skin off), 1/2 cup rice, broccoli, cucumber salad."
+      },
+      "note": "Marinated overnight. 40 minutes in the oven, mostly hands-off. Pack the 3 extra thighs as Thu/Fri lunches.",
+      "austin_total": {
+        "cal": 1805,
+        "p": 158
+      },
+      "cameron_total": {
+        "cal": 1210,
+        "p": 107
+      }
+    },
+    {
+      "day": "Wednesday",
+      "cuisine": "Italian",
+      "workout": true,
+      "breakfast": {
+        "recipe_id": "house-breakfast-eggs-sourdough-leftover-protein",
+        "austin": {
+          "cal": 530,
+          "p": 36
+        },
+        "austin_note": "3 eggs, sourdough, 1/2 cup chili (last of the breakfast chili).",
+        "cameron": {
+          "cal": 325,
+          "p": 22
+        },
+        "cameron_note": "Orange-date chia yogurt cup + 2 tbsp granola (grab-and-go). Or her egg, sourdough and 1/2 avocado on a slow morning.",
+        "cameron_recipe_id": "orange-date-chia-yogurt-cups"
+      },
+      "lunch": {
+        "recipe_id": "mediterranean-tuna-white-bean-crackers",
+        "austin": {
+          "cal": 425,
+          "p": 40
+        },
+        "austin_note": "Chili lunch: 1 1/4 cups + 1/2 cup Greek yogurt.",
+        "cameron": {
+          "cal": 285,
+          "p": 30
+        },
+        "cameron_note": "Tuna base + 1 can tuna, 1/2 pita.",
+        "austin_recipe_id": "mild-beef-black-bean-chili-big-batch"
+      },
+      "dinner": {
+        "recipe_id": "ny-strip-crispy-gnocchi-peas-gruyere",
+        "austin": {
+          "cal": 1240,
+          "p": 84
+        },
+        "austin_note": "Workout night: ~8 oz steak, 2/3 of the gnocchi, peas, Gruyere (+350 cal built in).",
+        "cameron": {
+          "cal": 650,
+          "p": 52
+        },
+        "cameron_note": "~5 oz steak, 1/3 of the gnocchi, peas and spinach."
+      },
+      "note": "Austin's big workout. 25 minutes, no prep. Tonight: tilapia to the fridge.",
+      "austin_total": {
+        "cal": 2195,
+        "p": 160
+      },
+      "cameron_total": {
+        "cal": 1260,
+        "p": 104
+      }
+    },
+    {
+      "day": "Thursday",
+      "cuisine": "Mediterranean",
+      "breakfast": {
+        "recipe_id": "house-breakfast-eggs-sourdough-leftover-protein",
+        "austin": {
+          "cal": 520,
+          "p": 44
+        },
+        "austin_note": "3 eggs, sourdough, ~3 oz leftover NY strip, herb yogurt. (No steak left? Add 2 eggs.)",
+        "cameron": {
+          "cal": 325,
+          "p": 22
+        },
+        "cameron_note": "Orange-date chia yogurt cup + 2 tbsp granola (grab-and-go). Or her egg, sourdough and 1/2 avocado on a slow morning.",
+        "cameron_recipe_id": "orange-date-chia-yogurt-cups"
+      },
+      "lunch": {
+        "recipe_id": "mediterranean-tuna-white-bean-crackers",
+        "austin": {
+          "cal": 485,
+          "p": 52
+        },
+        "austin_note": "Leftover Thai chicken: 2 thighs pulled, 1/2 cup rice, cucumber.",
+        "cameron": {
+          "cal": 285,
+          "p": 30
+        },
+        "cameron_note": "Last tuna base container + 1 can tuna.",
+        "austin_recipe_id": "thai-coconut-lime-roast-chicken-thighs"
+      },
+      "dinner": {
+        "recipe_id": "lemon-oregano-tilapia-couscous-chickpeas",
+        "austin": {
+          "cal": 850,
+          "p": 73
+        },
+        "austin_note": "9 oz tilapia, 1 cup couscous salad, herb yogurt, feta, tahini.",
+        "cameron": {
+          "cal": 600,
+          "p": 54
+        },
+        "cameron_note": "7 oz tilapia, 1/2 cup couscous salad, herb yogurt, tahini, 1/4 avocado."
+      },
+      "note": "22 minutes. Tonight: salmon and Austin's frozen chili lunch to the fridge.",
+      "austin_total": {
+        "cal": 1855,
+        "p": 169
+      },
+      "cameron_total": {
+        "cal": 1210,
+        "p": 106
+      }
+    },
+    {
+      "day": "Friday",
+      "cuisine": "Japanese",
+      "breakfast": {
+        "recipe_id": "house-breakfast-eggs-sourdough-leftover-protein",
+        "austin": {
+          "cal": 520,
+          "p": 44
+        },
+        "austin_note": "3 eggs, sourdough, rest of the steak or 3/4 cup Greek yogurt, hot sauce.",
+        "cameron": {
+          "cal": 325,
+          "p": 22
+        },
+        "cameron_note": "Orange-date chia yogurt cup + 2 tbsp granola (grab-and-go). Or her egg, sourdough and 1/2 avocado on a slow morning.",
+        "cameron_recipe_id": "orange-date-chia-yogurt-cups"
+      },
+      "lunch": {
+        "recipe_id": "thai-coconut-lime-roast-chicken-thighs",
+        "austin": {
+          "cal": 425,
+          "p": 40
+        },
+        "austin_note": "Frozen chili lunch (thawed overnight) + 1/2 cup Greek yogurt.",
+        "cameron": {
+          "cal": 270,
+          "p": 27
+        },
+        "cameron_note": "Leftover Thai chicken: 1 thigh, 1/3 cup rice, cucumber.",
+        "austin_recipe_id": "mild-beef-black-bean-chili-big-batch"
+      },
+      "dinner": {
+        "recipe_id": "teriyaki-salmon-sushi-rice-sesame-cucumber",
+        "austin": {
+          "cal": 940,
+          "p": 71
+        },
+        "austin_note": "10 oz salmon, 3/4 cup rice, broccoli, jammy egg.",
+        "cameron": {
+          "cal": 645,
+          "p": 45
+        },
+        "cameron_note": "6 oz salmon, 1/3 cup rice, broccoli, jammy egg, 1/4 avocado."
+      },
+      "note": "25 minutes. Tonight: rub the pork butt (5 min) for tomorrow's smoke.",
+      "austin_total": {
+        "cal": 1885,
+        "p": 155
+      },
+      "cameron_total": {
+        "cal": 1240,
+        "p": 94
+      }
+    },
+    {
+      "day": "Saturday",
+      "cuisine": "American BBQ",
+      "breakfast": {
+        "recipe_id": "house-breakfast-eggs-sourdough-leftover-protein",
+        "austin": {
+          "cal": 485,
+          "p": 42
+        },
+        "austin_note": "Smoker morning: 3 eggs, sourdough, 3/4 cup Greek yogurt with a date.",
+        "cameron": {
+          "cal": 380,
+          "p": 17
+        },
+        "cameron_note": "2 eggs, 1 slice sourdough, 1/2 avocado."
+      },
+      "lunch": {
+        "recipe_id": "mediterranean-tuna-white-bean-crackers",
+        "austin": {
+          "cal": 440,
+          "p": 45
+        },
+        "austin_note": "1 1/2 cans tuna mixed fresh: lemon, olive oil, cucumber, pickled onion, feta, 1/2 pita.",
+        "cameron": {
+          "cal": 285,
+          "p": 30
+        },
+        "cameron_note": "1 can tuna, same quick mix."
+      },
+      "dinner": {
+        "recipe_id": "smoked-pork-butt-apple-cabbage-slaw-sweet-potato",
+        "austin": {
+          "cal": 865,
+          "p": 76
+        },
+        "austin_note": "9 oz pulled pork, 2 tbsp BBQ sauce, slaw, 5 oz sweet potato.",
+        "cameron": {
+          "cal": 610,
+          "p": 52
+        },
+        "cameron_note": "6 oz pulled pork, 1 tbsp sauce, slaw, small sweet potato."
+      },
+      "note": "Smoker day: pork on ~7am, pulled ~3-4pm. Vacuum seal the leftovers for week 2.",
+      "austin_total": {
+        "cal": 1790,
+        "p": 163
+      },
+      "cameron_total": {
+        "cal": 1275,
+        "p": 99
+      }
+    }
+  ],
+  "prep": {
+    "cycle_note": "Cycle Dec 6 → 19, week 1 of 2 (new cycle; no plans ran Nov 22–Dec 5). Sunday covers Sun–Wed; weeknight pulls carry Thu–Sat. Everything is built from Austin's Dec 6 inventory plus one Whole Foods pickup. Freezer bank into week 2 (Dec 13): ~20 oz smoked pulled pork (vacuum sealed), 1 batch coconut-lime marinade, immunity-shot cubes, beef top sirloin cap, beef shoulder roast, 1 lb tilapia, 2 bone-in chicken thighs, 1 can + a little coconut milk, arborio rice. Tentative week 2: crock-pot shoulder pot roast with carrots and potatoes (Sun), sirloin cap with roast potatoes, coconut-lime tilapia curry, pulled-pork fried rice, pulled pork with sweet potato and slaw, and a chicken-thigh butternut risotto.",
+    "start_time": "Sun, right after pickup",
+    "sunday_hands_on": "~1h45 (about 2h15 start to finish)",
+    "phases": [
+      {
+        "key": "thaw",
+        "items": [
+          {
+            "id": "thaw-beef",
+            "name": "Ground beef 2 × 1 lb (sealed) → cold-water bath",
+            "when": "Sun, first thing",
+            "time": "35–45 min",
+            "passive": true,
+            "why": "No Friday pull this week. Change the water once at 20 min. It's ready by the time the knife work is done.",
+            "feeds": [
+              {
+                "recipe_id": "mild-beef-black-bean-chili-big-batch",
+                "when": "Sun dinner + lunches"
+              }
+            ]
+          },
+          {
+            "id": "thaw-salmon-a",
+            "name": "Half the salmon (~1 lb) → fridge, on a plate",
+            "when": "Sun (today)",
+            "feeds": [
+              {
+                "recipe_id": "greek-sheet-pan-salmon-feta-potatoes",
+                "when": "Mon dinner"
+              }
+            ]
+          },
+          {
+            "id": "thaw-thighs",
+            "name": "Bone-in skin-on chicken thighs (3 lb) → fridge, on a tray",
+            "when": "Sun (today)",
+            "why": "Thawed by Monday night, when they go into the marinade.",
+            "feeds": [
+              {
+                "recipe_id": "thai-coconut-lime-roast-chicken-thighs",
+                "when": "Tue dinner + Thu/Fri lunches"
+              }
+            ]
+          },
+          {
+            "id": "thaw-pork",
+            "name": "Pork butt (4 lb) → fridge, on a rimmed tray",
+            "when": "Sun (today)",
+            "why": "A 4 lb cut needs about 4 days in the fridge. Pulling it today means it's thawed by Thursday, rubbed Friday, smoked Saturday.",
+            "feeds": [
+              {
+                "recipe_id": "smoked-pork-butt-apple-cabbage-slaw-sweet-potato",
+                "when": "Sat dinner"
+              }
+            ]
+          },
+          {
+            "id": "thaw-strips",
+            "name": "NY strip steaks ×2 → fridge",
+            "when": "Mon night",
+            "day": "Monday",
+            "feeds": [
+              {
+                "recipe_id": "ny-strip-crispy-gnocchi-peas-gruyere",
+                "when": "Wed dinner"
+              }
+            ]
+          },
+          {
+            "id": "thaw-tilapia",
+            "name": "Tilapia, 1 lb (half of it) → fridge",
+            "when": "Wed night",
+            "day": "Wednesday",
+            "feeds": [
+              {
+                "recipe_id": "lemon-oregano-tilapia-couscous-chickpeas",
+                "when": "Thu dinner"
+              }
+            ]
+          },
+          {
+            "id": "thaw-salmon-b",
+            "name": "Rest of the salmon (~1 lb) + Austin's frozen chili lunch → fridge",
+            "when": "Thu night",
+            "day": "Thursday",
+            "feeds": [
+              {
+                "recipe_id": "teriyaki-salmon-sushi-rice-sesame-cucumber",
+                "when": "Fri dinner"
+              },
+              {
+                "recipe_id": "mild-beef-black-bean-chili-big-batch",
+                "when": "Fri lunch (Austin)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "start",
+        "items": [
+          {
+            "id": "st-rice",
+            "name": "Rice cooker: jasmine rice",
+            "qty": "1 1/2 cups dry",
+            "time": "2 min",
+            "passive": true,
+            "storage": "fridge",
+            "keeps": "5 days",
+            "use_by": "Fri",
+            "label": "Jasmine rice · Thai chicken (Tue) + chicken lunches (Thu/Fri)",
+            "why": "Start it first and forget it.",
+            "feeds": [
+              {
+                "recipe_id": "thai-coconut-lime-roast-chicken-thighs",
+                "when": "Tue dinner"
+              },
+              {
+                "recipe_id": "thai-coconut-lime-roast-chicken-thighs",
+                "when": "Thu/Fri lunches"
+              }
+            ]
+          },
+          {
+            "id": "st-brine",
+            "name": "Pickle brine on the stove (red wine vinegar, water, sugar, salt), just until dissolved",
+            "time": "3 min",
+            "passive": true,
+            "component_id": "quick-pickled-red-onion",
+            "why": "It needs to cool a bit before the onions go in, so warm it now."
+          }
+        ]
+      },
+      {
+        "key": "knife",
+        "items": [
+          {
+            "id": "k-onions",
+            "name": "Onions",
+            "qty": "2 yellow · 1 red",
+            "cut": "yellow: ¼-inch dice (chili) · red: ¾ thin-sliced for the pickle, ¼ in wedges for Mon salmon",
+            "storage": "fridge",
+            "keeps": "5 days",
+            "label": "Red onion wedges · Greek salmon (Mon)",
+            "feeds": [
+              {
+                "recipe_id": "mild-beef-black-bean-chili-big-batch",
+                "when": "Sun"
+              },
+              {
+                "recipe_id": "greek-sheet-pan-salmon-feta-potatoes",
+                "when": "Mon dinner"
+              }
+            ]
+          },
+          {
+            "id": "k-pepper-garlic",
+            "name": "Bell pepper, garlic, jalapeños",
+            "qty": "1 pepper · 1 head garlic · 2 jalapeños",
+            "cut": "pepper diced · garlic: 4 cloves minced (chili) + 5 grated (marinade, herb yogurt) · jalapeños thin rounds",
+            "storage": "fridge",
+            "keeps": "5 days",
+            "label": "Sliced jalapeño · Austin's chili + eggs (Mon–Wed)",
+            "feeds": [
+              {
+                "recipe_id": "mild-beef-black-bean-chili-big-batch",
+                "when": "Sun + Austin lunches"
+              }
+            ]
+          },
+          {
+            "id": "k-cuke-parsley",
+            "name": "Cucumber + parsley",
+            "qty": "1 cucumber · 1 bunch parsley",
+            "cut": "cucumber ¼-inch dice · parsley chopped (½ cup for tuna base, 2 tbsp herb yogurt, rest wrapped for Thu)",
+            "storage": "fridge",
+            "keeps": "4 days",
+            "use_by": "Thu",
+            "label": "Chopped parsley · tuna base (Sun) + tilapia (Thu)",
+            "feeds": [
+              {
+                "recipe_id": "mediterranean-tuna-white-bean-crackers",
+                "when": "Sun–Thu lunches"
+              },
+              {
+                "recipe_id": "lemon-oregano-tilapia-couscous-chickpeas",
+                "when": "Thu dinner"
+              }
+            ]
+          },
+          {
+            "id": "k-juice-oranges",
+            "name": "Oranges, carrots, ginger, turmeric",
+            "qty": "5 oranges · 4 carrots · 3-inch ginger · 1-inch turmeric",
+            "cut": "2½ oranges peeled for juice, 2½ segmented for chia cups · carrots chopped · ginger: 2 inches for juice, 1 tbsp grated for marinade",
+            "label": "Orange segments · Cameron's chia cups (Mon–Fri)",
+            "feeds": [
+              {
+                "recipe_id": "orange-carrot-ginger-turmeric-shots",
+                "when": "Mon–Wed"
+              },
+              {
+                "recipe_id": "orange-date-chia-yogurt-cups",
+                "when": "Mon–Fri"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "proteins",
+        "items": [
+          {
+            "id": "p-chili",
+            "name": "Big-batch mild chili (~11 cups)",
+            "component_id": "mild-beef-black-bean-chili-big-batch",
+            "thaw_ref": "thaw-beef",
+            "time": "15 min hands-on + 45 min simmer",
+            "passive": false,
+            "steps": [
+              "Brown beef, drain most fat",
+              "Onion + pepper 6 min, garlic + tomato paste 1 min",
+              "Spices 1 min",
+              "Tomatoes, beans, broth; simmer 45 min while you do the sauces and the pack phase"
+            ],
+            "storage": "fridge",
+            "keeps": "4 days",
+            "use_by": "Wed",
+            "freeze": "Freeze 1 Austin lunch portion (1¼ cups) for Friday; pull it Thursday night.",
+            "label": "Chili · Sun dinner + Austin lunches (Mon–Wed) + eggs",
+            "feeds": [
+              {
+                "recipe_id": "mild-beef-black-bean-chili-big-batch",
+                "when": "Sun dinner"
+              },
+              {
+                "recipe_id": "mild-beef-black-bean-chili-big-batch",
+                "when": "Mon–Wed + Fri lunch (Austin)"
+              },
+              {
+                "recipe_id": "house-breakfast-eggs-sourdough-leftover-protein",
+                "when": "Mon–Wed breakfast (Austin)"
+              }
+            ]
+          },
+          {
+            "id": "p-thighs-marinate",
+            "name": "Thighs into the coconut-lime marinade (bag, squeeze out air)",
+            "component_id": "coconut-lime-garlic-marinade",
+            "thaw_ref": "thaw-thighs",
+            "time": "2 min",
+            "day": "Monday",
+            "when": "Mon night",
+            "feeds": [
+              {
+                "recipe_id": "thai-coconut-lime-roast-chicken-thighs",
+                "when": "Tue dinner"
+              }
+            ]
+          },
+          {
+            "id": "p-pork-rub",
+            "name": "Pat dry, Dijon + rub the pork butt, uncovered on a rack in the fridge overnight",
+            "component_id": "smoked-pork-butt-apple-cabbage-slaw-sweet-potato",
+            "thaw_ref": "thaw-pork",
+            "time": "5 min",
+            "day": "Friday",
+            "when": "Fri night",
+            "feeds": [
+              {
+                "recipe_id": "smoked-pork-butt-apple-cabbage-slaw-sweet-potato",
+                "when": "Sat dinner"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "sauces",
+        "items": [
+          {
+            "id": "s-herb-yogurt",
+            "name": "Herb yogurt sauce (1½ batch)",
+            "component_id": "herb-yogurt-sauce",
+            "time": "5 min",
+            "storage": "fridge",
+            "keeps": "5 days",
+            "use_by": "Thu",
+            "label": "Herb yogurt · Greek salmon (Mon) + tilapia (Thu) + Austin's eggs",
+            "feeds": [
+              {
+                "recipe_id": "greek-sheet-pan-salmon-feta-potatoes",
+                "when": "Mon dinner"
+              },
+              {
+                "recipe_id": "lemon-oregano-tilapia-couscous-chickpeas",
+                "when": "Thu dinner"
+              },
+              {
+                "recipe_id": "house-breakfast-eggs-sourdough-leftover-protein",
+                "when": "Austin's eggs"
+              }
+            ]
+          },
+          {
+            "id": "s-coconut-lime",
+            "name": "Coconut-lime garlic marinade (2x batch)",
+            "component_id": "coconut-lime-garlic-marinade",
+            "time": "6 min",
+            "storage": "fridge",
+            "keeps": "5 days",
+            "freeze": "Freeze the second batch flat in a bag: it's week 2's coconut-lime tilapia curry base.",
+            "label": "Coconut-lime marinade · Thai chicken (Tue)",
+            "feeds": [
+              {
+                "recipe_id": "thai-coconut-lime-roast-chicken-thighs",
+                "when": "Tue dinner"
+              }
+            ]
+          },
+          {
+            "id": "s-shots",
+            "name": "Orange-carrot-ginger-turmeric shots (blender)",
+            "component_id": "orange-carrot-ginger-turmeric-shots",
+            "time": "10 min",
+            "storage": "fridge",
+            "keeps": "3 days",
+            "freeze": "Pour half into an ice-cube tray; blend a few cubes with water for a shot in week 2.",
+            "label": "Immunity shots · Mon–Wed (4 oz each)",
+            "why": "Optional. ~60 cal per 4 oz, not counted in the macros."
+          }
+        ]
+      },
+      {
+        "key": "crunch",
+        "items": [
+          {
+            "id": "c-pickled-onion",
+            "name": "Quick-pickled red onion (+ a few jalapeño rounds in a separate small jar for Austin)",
+            "component_id": "quick-pickled-red-onion",
+            "time": "5 min",
+            "storage": "fridge",
+            "keeps": "2 weeks",
+            "label": "Pickled red onion · chili (Sun) + tuna base (Mon–Thu) + pulled pork (Sat)",
+            "feeds": [
+              {
+                "recipe_id": "mild-beef-black-bean-chili-big-batch",
+                "when": "Sun topping"
+              },
+              {
+                "recipe_id": "mediterranean-tuna-white-bean-crackers",
+                "when": "lunch base"
+              },
+              {
+                "recipe_id": "smoked-pork-butt-apple-cabbage-slaw-sweet-potato",
+                "when": "Sat dinner"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "pack",
+        "items": [
+          {
+            "id": "pk-tuna-base",
+            "name": "Tuna white bean base (no artichokes this week) → Sun lunch + 4 containers",
+            "component_id": "mediterranean-tuna-white-bean-crackers",
+            "time": "8 min",
+            "storage": "fridge",
+            "keeps": "4 days",
+            "use_by": "Thu",
+            "steps": [
+              "Whisk lemon, olive oil, oregano, salt, pepper",
+              "Fold in cannellini, diced cucumber, pickled onion, parsley, feta",
+              "Sun lunch for both, then 4 containers for Cameron Mon–Thu; tuna stays in the can until lunch"
+            ],
+            "label": "Tuna base · Cameron lunch (Mon–Thu)",
+            "feeds": [
+              {
+                "recipe_id": "mediterranean-tuna-white-bean-crackers",
+                "when": "Sun lunch + Cameron Mon–Thu"
+              }
+            ]
+          },
+          {
+            "id": "pk-chili-lunch",
+            "name": "Austin chili lunches: 4 containers × 1¼ cups (3 fridge, 1 freezer)",
+            "component_id": "mild-beef-black-bean-chili-big-batch",
+            "time": "5 min",
+            "storage": "fridge",
+            "keeps": "4 days",
+            "freeze": "Friday's container goes straight into the freezer.",
+            "label": "Chili 1¼ c · Austin lunch (Mon / Tue / Wed / Fri-frozen)",
+            "why": "Let the chili cool 20 minutes before lidding.",
+            "feeds": [
+              {
+                "recipe_id": "mild-beef-black-bean-chili-big-batch",
+                "when": "Austin lunches"
+              }
+            ]
+          },
+          {
+            "id": "pk-chia",
+            "name": "Orange-date chia yogurt cups ×5",
+            "component_id": "orange-date-chia-yogurt-cups",
+            "time": "8 min",
+            "storage": "fridge",
+            "keeps": "5 days",
+            "use_by": "Fri",
+            "label": "Chia cup · Cameron breakfast (Mon–Fri)",
+            "feeds": [
+              {
+                "recipe_id": "orange-date-chia-yogurt-cups",
+                "when": "Mon–Fri breakfast (Cameron)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "midcycle",
+        "title": "Weeknight get-aheads (2–5 min each)",
+        "items": [
+          {
+            "id": "mc-chicken-lunch",
+            "name": "After Tuesday dinner: pull the meat off 3 extra thighs → 2 lunch boxes with rice + cucumber",
+            "day": "Tuesday",
+            "time": "5 min",
+            "storage": "fridge",
+            "keeps": "4 days",
+            "label": "Thai chicken + rice · Austin lunch (Thu) / Cameron lunch (Fri)",
+            "feeds": [
+              {
+                "recipe_id": "thai-coconut-lime-roast-chicken-thighs",
+                "when": "Thu lunch (Austin) + Fri lunch (Cameron)"
+              }
+            ]
+          },
+          {
+            "id": "mc-slaw",
+            "name": "Saturday while the pork smokes: shred ½ cabbage, apple, carrot; toss slaw; sweet potatoes in at 400°F at ~2:30",
+            "day": "Saturday",
+            "time": "15 min",
+            "feeds": [
+              {
+                "recipe_id": "smoked-pork-butt-apple-cabbage-slaw-sweet-potato",
+                "when": "Sat dinner"
+              }
+            ]
+          },
+          {
+            "id": "mc-bank",
+            "name": "Saturday night: vacuum seal leftover pulled pork in 7–8 oz bags, label 'Pulled pork · week 2'",
+            "day": "Saturday",
+            "time": "10 min",
+            "storage": "vacuum",
+            "freeze": "Freezer bank for week 2 (2–3 meals).",
+            "label": "Pulled pork 7–8 oz · week 2 (Dec 13–19)"
+          }
+        ]
+      }
+    ]
+  }
+}

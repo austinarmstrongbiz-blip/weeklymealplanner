@@ -1,0 +1,59 @@
+{
+  "week_date": "2026-12-06",
+  "completed_at": "2026-12-06T15:00:00Z",
+  "eat_out_nights": [],
+  "workout_days": [
+    "Wednesday"
+  ],
+  "last_week_feedback": {
+    "repeat": [],
+    "avoid": [],
+    "notes": "Nothing to repeat or drop. No plans were made for Nov 22 or Nov 29."
+  },
+  "cravings": "Chili, made today, to eat through the week. Cameron always likes Mediterranean or Thai.",
+  "protein_rotation": {
+    "increase": [],
+    "reduce": [],
+    "notes": "Use what's in the freezer; more can be bought."
+  },
+  "prep_availability": "short",
+  "prep_day": "Sunday (today), 2-3 hours, keep it as simple as possible",
+  "plan_start": "Sunday 2026-12-06 (tonight)",
+  "cameron_notes": "Nothing new. Standing: no spice, grab-and-go lunches and breakfasts, Mediterranean/Asian, not Mexican or bowls.",
+  "travel": "None.",
+  "inventory_answers": {
+    "full_inventory_given": true,
+    "note": "Austin's Dec 6 walkthrough is the complete on-hand list; anything not on it is gone.",
+    "items": [
+      "5 oranges",
+      "granola",
+      "chia seeds",
+      "6 cans tuna",
+      "2 cans organic coconut milk",
+      "2 bone-in chicken thighs",
+      "2 lb tilapia",
+      "2 NY strip steaks",
+      "4 lb pork butt",
+      "2 lb ground beef",
+      "beef top sirloin cap",
+      "beef shoulder roast",
+      "2 lb Atlantic salmon fillets",
+      "3 lb bone-in skin-on chicken thighs",
+      "Gruyere",
+      "feta",
+      "plain nonfat Greek yogurt",
+      "1 package gnocchi",
+      "Medjool dates",
+      "1 can black beans",
+      "1 can sweet peas",
+      "1 can cannellini",
+      "sushi rice",
+      "arborio rice",
+      "most pantry staples"
+    ],
+    "ideas": "Maybe an immunity juice: oranges, carrots, turmeric, ginger."
+  },
+  "cameron_answers": "None.",
+  "shopping": "Amazon Whole Foods pickup today (Sunday). Save as much money as possible; eat at home every night.",
+  "generated_by": "claude (scheduled Friday run, answered Sunday Dec 6)"
+}

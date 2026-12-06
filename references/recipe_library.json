@@ -24820,7 +24820,10 @@
         "Cool on the counter 30 minutes, uncovered. They'll turn bright pink.",
         "Lid and refrigerate. Ready in 30 minutes, best after a few hours, good for 2 weeks."
       ],
-      "batch_note": "This is the cheapest flavor upgrade in the kitchen: one 79\u00a2 onion becomes a topping for tacos, bowls, burgers, salads and slaw for 2 weeks. Reuse the brine once for a second batch (cucumber, radish or jalape\u00f1o)."
+      "batch_note": "This is the cheapest flavor upgrade in the kitchen: one 79\u00a2 onion becomes a topping for tacos, bowls, burgers, salads and slaw for 2 weeks. Reuse the brine once for a second batch (cucumber, radish or jalape\u00f1o).",
+      "history": {
+        "last_used": "2026-12-06"
+      }
     },
     {
       "id": "lemon-herb-chicken-thighs-component",
@@ -24968,7 +24971,10 @@
         "Thin with water until it drizzles.",
         "Taste for salt and lemon."
       ],
-      "batch_note": "About 6g of protein per \u00bc cup, so it lifts Cameron's lunch protein compared with an oil dressing."
+      "batch_note": "About 6g of protein per \u00bc cup, so it lifts Cameron's lunch protein compared with an oil dressing.",
+      "history": {
+        "last_used": "2026-12-06"
+      }
     },
     {
       "id": "satay-peanut-glazed-chicken-coconut-rice-rd135",
@@ -28148,7 +28154,7 @@
       "batch_note": "The base keeps 4 days. Stirring the tuna in each day keeps it fresh and makes the lunch grab-and-go. No spice.",
       "cameron_note": "Lunch size: 1 can tuna, a small scoop (~\u00bd cup) of base, 4 crackers. Austin: 1\u00bd cans, \u00be cup base, 6 crackers.",
       "history": {
-        "last_used": "2026-11-15"
+        "last_used": "2026-12-06"
       }
     },
     {
@@ -28558,7 +28564,10 @@
         "Crumble feta over everything, squeeze lemon, and serve with a spoon of herb yogurt."
       ],
       "batch_note": "Weeknight-fast: 5 minutes hands-on. Thaw the salmon in the fridge overnight Monday.",
-      "cameron_note": "Dinner size: 5 oz salmon + \u00bd cup cannellini roasted in the pan, 5 oz potatoes, 1 oz feta, \u00bc cup herb yogurt."
+      "cameron_note": "Dinner size: 5 oz salmon + \u00bd cup cannellini roasted in the pan, 5 oz potatoes, 1 oz feta, \u00bc cup herb yogurt.",
+      "history": {
+        "last_used": "2026-12-06"
+      }
     },
     {
       "id": "miso-butter-salmon-rice-cucumber",
@@ -29083,7 +29092,7 @@
       "batch_note": "No batching: this is the everyday breakfast. It uses up the week's sauces and the last few ounces of dinner protein.",
       "cameron_note": "1 egg, 1 slice sourdough, \u00bd avocado, \u00bc cup cottage cheese (~355 cal, 18g P).",
       "history": {
-        "last_used": "2026-11-15"
+        "last_used": "2026-12-06"
       }
     },
     {
@@ -31911,6 +31920,974 @@
       "history": {
         "first_used": null,
         "last_used": null,
+        "times_made": 0,
+        "ratings": [],
+        "avg_rating": {
+          "austin": null,
+          "cameron": null,
+          "combined": null
+        }
+      },
+      "retired": false
+    },
+    {
+      "id": "mild-beef-black-bean-chili-big-batch",
+      "name": "Big-Batch Mild Beef & Black Bean Chili",
+      "cuisine": "American",
+      "meal_type": "dinner",
+      "added_date": "2026-12-06",
+      "source_account": "Above Kitch (Claude)",
+      "prep": "15 min",
+      "cook": "55 min",
+      "total": "70 min",
+      "spice_level": "Mild (Austin adds jalapeno + hot sauce at the table)",
+      "tags": [
+        "batch-friendly",
+        "beef",
+        "budget",
+        "butcherbox",
+        "claude-built",
+        "freezer-friendly",
+        "high-protein",
+        "meal-prep",
+        "one-pot",
+        "winter-2026"
+      ],
+      "equipment": "Le Creuset or large Dutch oven",
+      "macro_strings": {
+        "austin": "900 cal | 76g P | 34g F | 72g C",
+        "cameron": "595 cal | 50g P | 22g F | 46g C"
+      },
+      "macros": {
+        "austin": {
+          "cal": 900,
+          "p": 76,
+          "f": 34,
+          "c": 72
+        },
+        "cameron": {
+          "cal": 595,
+          "p": 50,
+          "f": 22,
+          "c": 46
+        }
+      },
+      "serving_note": "Makes ~11 cups. ~290 cal / 23g P per cup.",
+      "ingredients": [
+        {
+          "name": "Ground beef (ButcherBox, on hand), thawed",
+          "qty": "2 lb"
+        },
+        {
+          "name": "Yellow onions, diced",
+          "qty": "2"
+        },
+        {
+          "name": "Green bell pepper, diced",
+          "qty": "1"
+        },
+        {
+          "name": "Garlic, minced",
+          "qty": "4 cloves"
+        },
+        {
+          "name": "Tomato paste",
+          "qty": "3 tbsp"
+        },
+        {
+          "name": "Chili powder",
+          "qty": "3 tbsp"
+        },
+        {
+          "name": "Cumin",
+          "qty": "1 tbsp"
+        },
+        {
+          "name": "Smoked paprika",
+          "qty": "2 tsp"
+        },
+        {
+          "name": "Dried oregano",
+          "qty": "1 tsp"
+        },
+        {
+          "name": "Cinnamon",
+          "qty": "1/4 tsp"
+        },
+        {
+          "name": "Crushed tomatoes",
+          "qty": "28 oz can"
+        },
+        {
+          "name": "Fire-roasted diced tomatoes",
+          "qty": "15 oz can"
+        },
+        {
+          "name": "Black beans (on hand), rinsed",
+          "qty": "1 can"
+        },
+        {
+          "name": "Kidney beans, rinsed",
+          "qty": "1 can"
+        },
+        {
+          "name": "Chicken broth",
+          "qty": "1 cup"
+        },
+        {
+          "name": "Brown sugar",
+          "qty": "1 tsp"
+        },
+        {
+          "name": "Salt + pepper",
+          "qty": "to taste"
+        },
+        {
+          "name": "To serve: plain Greek yogurt, Gruyere (on hand), scallions, cilantro, pickled red onion",
+          "qty": "per person"
+        },
+        {
+          "name": "Austin only: sliced jalapeno, cayenne or hot sauce",
+          "qty": "to taste"
+        }
+      ],
+      "instructions": [
+        "Brown the beef in the pot over medium-high heat, breaking it up, 8 minutes. Spoon off most of the fat.",
+        "Add onions and bell pepper with a pinch of salt; cook 6 minutes until soft. Add garlic and tomato paste, 1 minute.",
+        "Stir in chili powder, cumin, smoked paprika, oregano and cinnamon; toast 1 minute.",
+        "Add both tomatoes, both beans, broth and brown sugar. Bring to a boil, then simmer partly covered 40-45 minutes, stirring now and then.",
+        "Season with salt and pepper. Keep the pot mild: Austin heats his own bowl.",
+        "Portion: Sunday dinner, 3 Austin lunch containers (1 1/4 cups each) for Mon-Wed, 1 more frozen for Friday, and ~1 1/2 cups for Austin's eggs."
+      ],
+      "batch_note": "Keeps 4 days in the fridge, 3 months frozen. Freeze Friday's lunch portion on Sunday and pull it Thursday night.",
+      "cameron_note": "1 3/4 cups, 1/4 cup Greek yogurt, a little Gruyere, scallions. Mild pot, no added heat.",
+      "austin_note": "Dinner: 2 1/2 cups + 1/2 cup Greek yogurt + 1 oz Gruyere + jalapeno. Lunch: 1 1/4 cups + 1/2 cup yogurt (~425 cal, 40g P).",
+      "history": {
+        "first_used": "2026-12-06",
+        "last_used": "2026-12-06",
+        "times_made": 0,
+        "ratings": [],
+        "avg_rating": {
+          "austin": null,
+          "cameron": null,
+          "combined": null
+        }
+      },
+      "retired": false
+    },
+    {
+      "id": "coconut-lime-garlic-marinade",
+      "name": "Coconut-Lime Garlic Marinade (mild)",
+      "cuisine": "Thai",
+      "meal_type": "component",
+      "added_date": "2026-12-06",
+      "source_account": "Above Kitch (Claude)",
+      "prep": "5 min",
+      "cook": "",
+      "total": "5 min",
+      "spice_level": "None",
+      "tags": [
+        "batch-friendly",
+        "claude-built",
+        "component",
+        "freezer-friendly",
+        "marinade",
+        "winter-2026"
+      ],
+      "equipment": "Jar or bowl",
+      "macro_strings": {
+        "austin": null,
+        "cameron": null
+      },
+      "macros": {
+        "austin": null,
+        "cameron": null
+      },
+      "serving_note": "1 batch marinates 3 lb chicken. Recipe is for 1 batch; make 2x and freeze one.",
+      "storage_note": "Jar in the fridge, or a flat freezer bag.",
+      "keeps": "5 days",
+      "freezes": "Yes, 3 months. Thaw overnight in the fridge.",
+      "ingredients": [
+        {
+          "name": "Coconut milk (on hand), well stirred",
+          "qty": "2/3 cup"
+        },
+        {
+          "name": "Fish sauce",
+          "qty": "2 tbsp"
+        },
+        {
+          "name": "Soy sauce",
+          "qty": "1 tbsp"
+        },
+        {
+          "name": "Brown sugar",
+          "qty": "1 1/2 tbsp"
+        },
+        {
+          "name": "Limes, zest + juice",
+          "qty": "2"
+        },
+        {
+          "name": "Garlic, grated",
+          "qty": "4 cloves"
+        },
+        {
+          "name": "Fresh ginger, grated",
+          "qty": "1 tbsp"
+        },
+        {
+          "name": "Cilantro stems, minced",
+          "qty": "2 tbsp"
+        },
+        {
+          "name": "Black pepper",
+          "qty": "1/2 tsp"
+        }
+      ],
+      "instructions": [
+        "Whisk everything together in a jar.",
+        "Pour over chicken (or fish) in a zip bag, squeeze out the air and refrigerate 12-24 hours (fish: 30 minutes max)."
+      ],
+      "history": {
+        "first_used": "2026-12-06",
+        "last_used": "2026-12-06",
+        "times_made": 0,
+        "ratings": [],
+        "avg_rating": {
+          "austin": null,
+          "cameron": null,
+          "combined": null
+        }
+      },
+      "retired": false
+    },
+    {
+      "id": "thai-coconut-lime-roast-chicken-thighs",
+      "name": "Thai Coconut-Lime Roast Chicken Thighs with Jasmine Rice & Cucumber Salad",
+      "cuisine": "Thai",
+      "meal_type": "dinner",
+      "added_date": "2026-12-06",
+      "source_account": "Above Kitch (Claude)",
+      "prep": "10 min",
+      "cook": "40 min",
+      "total": "50 min (+ overnight marinade)",
+      "spice_level": "None (Austin adds sriracha)",
+      "tags": [
+        "batch-friendly",
+        "budget",
+        "butcherbox",
+        "chicken",
+        "claude-built",
+        "high-protein",
+        "sheet-pan",
+        "winter-2026"
+      ],
+      "equipment": "Breville Smart Oven Pro or oven, sheet pan, rice cooker",
+      "macro_strings": {
+        "austin": "850 cal | 82g P | 30g F | 58g C",
+        "cameron": "600 cal | 55g P | 20g F | 44g C"
+      },
+      "macros": {
+        "austin": {
+          "cal": 850,
+          "p": 82,
+          "f": 30,
+          "c": 58
+        },
+        "cameron": {
+          "cal": 600,
+          "p": 55,
+          "f": 20,
+          "c": 44
+        }
+      },
+      "serving_note": "Roast all 8 thighs: 5 for dinner, 3 for Thu/Fri lunches.",
+      "ingredients": [
+        {
+          "name": "Bone-in skin-on chicken thighs (on hand), thawed",
+          "qty": "3 lb (~8)"
+        },
+        {
+          "name": "Coconut-lime garlic marinade (component)",
+          "qty": "1 batch"
+        },
+        {
+          "name": "Broccoli, cut in florets",
+          "qty": "1 crown"
+        },
+        {
+          "name": "Cooked jasmine rice (Sunday batch)",
+          "qty": "3/4 cup Austin / 1/2 cup Cameron"
+        },
+        {
+          "name": "English cucumber, thinly sliced",
+          "qty": "1"
+        },
+        {
+          "name": "Rice vinegar + sugar + pinch salt",
+          "qty": "2 tbsp + 1 tsp"
+        },
+        {
+          "name": "Cilantro + scallions",
+          "qty": "to finish"
+        },
+        {
+          "name": "Lime wedges",
+          "qty": "to serve"
+        }
+      ],
+      "instructions": [
+        "Monday night: put the thawed thighs in a bag with the marinade.",
+        "Tuesday: heat the oven to 425F. Lay the thighs skin-up on a sheet pan, wipe off excess marinade and roast 25 minutes.",
+        "Add the broccoli to the pan with a little oil and salt; roast 12-15 minutes more until the thighs hit 175F and the skin is browned.",
+        "Toss the cucumber with rice vinegar, sugar and salt. Microwave the rice with a splash of water.",
+        "Plate thighs over rice with broccoli and cucumber; finish with cilantro, scallions and lime.",
+        "Pull the meat off the 3 extra thighs, drop the skin, and pack with rice + cucumber for Austin Thu and Cameron Fri lunch."
+      ],
+      "batch_note": "Marinade made Sunday. Rice from Sunday. Extra thighs become 2 lunches.",
+      "cameron_note": "2 thighs, skin off, 1/2 cup rice, broccoli, cucumber. No chili.",
+      "austin_note": "3 thighs (skin off or keep one), 3/4 cup rice, broccoli, cucumber, sriracha.",
+      "history": {
+        "first_used": "2026-12-06",
+        "last_used": "2026-12-06",
+        "times_made": 0,
+        "ratings": [],
+        "avg_rating": {
+          "austin": null,
+          "cameron": null,
+          "combined": null
+        }
+      },
+      "retired": false
+    },
+    {
+      "id": "ny-strip-crispy-gnocchi-peas-gruyere",
+      "name": "Seared NY Strip with Crispy Gnocchi, Peas, Spinach & Gruyere",
+      "cuisine": "Italian",
+      "meal_type": "dinner",
+      "added_date": "2026-12-06",
+      "source_account": "Above Kitch (Claude)",
+      "prep": "5 min",
+      "cook": "20 min",
+      "total": "25 min",
+      "spice_level": "None (Austin adds red pepper flakes)",
+      "tags": [
+        "beef",
+        "butcherbox",
+        "cast-iron",
+        "claude-built",
+        "high-protein",
+        "quick",
+        "steak",
+        "winter-2026",
+        "workout-night"
+      ],
+      "equipment": "Cast-iron skillet, nonstick skillet",
+      "macro_strings": {
+        "austin": "1240 cal | 84g P | 50g F | 98g C",
+        "cameron": "650 cal | 52g P | 26g F | 44g C"
+      },
+      "macros": {
+        "austin": {
+          "cal": 1240,
+          "p": 84,
+          "f": 50,
+          "c": 98
+        },
+        "cameron": {
+          "cal": 650,
+          "p": 52,
+          "f": 26,
+          "c": 44
+        }
+      },
+      "serving_note": "Workout-night dinner for Austin (portion includes the +300-400 cal).",
+      "ingredients": [
+        {
+          "name": "NY strip steaks (on hand), thawed",
+          "qty": "2 (Austin ~10 oz raw, Cameron ~7 oz)"
+        },
+        {
+          "name": "Potato gnocchi (on hand)",
+          "qty": "1 package (Austin 2/3, Cameron 1/3)"
+        },
+        {
+          "name": "Sweet peas (on hand), drained",
+          "qty": "1 can"
+        },
+        {
+          "name": "Baby spinach",
+          "qty": "2 big handfuls"
+        },
+        {
+          "name": "Lemon",
+          "qty": "1/2, zest + juice"
+        },
+        {
+          "name": "Gruyere (on hand), grated",
+          "qty": "1 oz"
+        },
+        {
+          "name": "Garlic, smashed",
+          "qty": "2 cloves"
+        },
+        {
+          "name": "Olive oil",
+          "qty": "1 1/2 tbsp"
+        },
+        {
+          "name": "Salt, pepper, red pepper flakes (Austin)",
+          "qty": "to taste"
+        }
+      ],
+      "instructions": [
+        "Pat the steaks dry and salt them well; let them sit 20 minutes while you heat the cast iron until smoking.",
+        "Sear 4-5 minutes per side for medium-rare (130F), basting with the garlic in the last minute. Rest 8 minutes.",
+        "Meanwhile, in a nonstick pan, crisp the gnocchi straight from the package in 1 tbsp oil, 8-10 minutes, without boiling.",
+        "Add the peas and spinach, toss 1 minute to wilt, then the lemon zest and juice.",
+        "Slice the steak. Plate with the gnocchi and finish with Gruyere.",
+        "Save any leftover steak for Austin's Thu/Fri breakfasts."
+      ],
+      "batch_note": "Nothing to prep ahead: pull the steaks Monday night.",
+      "cameron_note": "~5 oz cooked steak, 1/3 of the gnocchi, peas and spinach, a little Gruyere.",
+      "austin_note": "Workout night: ~8 oz cooked steak and 2/3 of the gnocchi.",
+      "history": {
+        "first_used": "2026-12-06",
+        "last_used": "2026-12-06",
+        "times_made": 0,
+        "ratings": [],
+        "avg_rating": {
+          "austin": null,
+          "cameron": null,
+          "combined": null
+        }
+      },
+      "retired": false
+    },
+    {
+      "id": "lemon-oregano-tilapia-couscous-chickpeas",
+      "name": "Lemon-Oregano Tilapia with Couscous, Chickpeas, Tomatoes & Herb Yogurt",
+      "cuisine": "Mediterranean",
+      "meal_type": "dinner",
+      "added_date": "2026-12-06",
+      "source_account": "Above Kitch (Claude)",
+      "prep": "10 min",
+      "cook": "12 min",
+      "total": "22 min",
+      "spice_level": "None (Austin adds Calabrian chili or flakes)",
+      "tags": [
+        "air-fryer",
+        "budget",
+        "claude-built",
+        "fish",
+        "high-protein",
+        "quick",
+        "tilapia",
+        "winter-2026"
+      ],
+      "equipment": "Air fryer or Breville, small pot",
+      "macro_strings": {
+        "austin": "850 cal | 73g P | 26g F | 78g C",
+        "cameron": "600 cal | 54g P | 20g F | 50g C"
+      },
+      "macros": {
+        "austin": {
+          "cal": 850,
+          "p": 73,
+          "f": 26,
+          "c": 78
+        },
+        "cameron": {
+          "cal": 600,
+          "p": 54,
+          "f": 20,
+          "c": 50
+        }
+      },
+      "ingredients": [
+        {
+          "name": "Tilapia (on hand), thawed",
+          "qty": "1 lb (Austin 9 oz, Cameron 7 oz)"
+        },
+        {
+          "name": "Olive oil",
+          "qty": "1 tbsp"
+        },
+        {
+          "name": "Lemon",
+          "qty": "1, zest + juice"
+        },
+        {
+          "name": "Dried oregano + garlic powder + smoked paprika",
+          "qty": "1 tsp + 1/2 tsp + 1/2 tsp"
+        },
+        {
+          "name": "Couscous (pantry)",
+          "qty": "2/3 cup dry"
+        },
+        {
+          "name": "Chickpeas (pantry), rinsed",
+          "qty": "1 can"
+        },
+        {
+          "name": "Cherry tomatoes, halved",
+          "qty": "1 cup"
+        },
+        {
+          "name": "Cucumber, diced",
+          "qty": "1/2"
+        },
+        {
+          "name": "Baby spinach",
+          "qty": "1 handful"
+        },
+        {
+          "name": "Parsley, chopped",
+          "qty": "2 tbsp"
+        },
+        {
+          "name": "Feta (on hand)",
+          "qty": "1 1/2 oz"
+        },
+        {
+          "name": "Herb yogurt sauce (component)",
+          "qty": "1/2 cup"
+        },
+        {
+          "name": "Tahini",
+          "qty": "1 1/2 tbsp"
+        },
+        {
+          "name": "Avocado (Cameron only)",
+          "qty": "1/4"
+        }
+      ],
+      "instructions": [
+        "Pour 1 cup boiling water over the couscous with a pinch of salt; cover 5 minutes, then fluff.",
+        "Rub the tilapia with oil, lemon zest, oregano, garlic powder, paprika and salt. Air fry at 400F for 8-10 minutes.",
+        "Toss the couscous with chickpeas, tomatoes, cucumber, spinach, parsley, half the lemon juice and a drizzle of oil.",
+        "Plate couscous, top with the fish, feta and herb yogurt; drizzle tahini and the rest of the lemon."
+      ],
+      "cameron_note": "7 oz raw tilapia, 1/2 cup couscous salad, 1/4 cup herb yogurt, 1/2 tbsp tahini, 1/4 avocado.",
+      "austin_note": "9 oz raw tilapia, 1 cup couscous salad, 1/4 cup herb yogurt, 1 oz feta, 1 tbsp tahini, Calabrian chili.",
+      "history": {
+        "first_used": "2026-12-06",
+        "last_used": "2026-12-06",
+        "times_made": 0,
+        "ratings": [],
+        "avg_rating": {
+          "austin": null,
+          "cameron": null,
+          "combined": null
+        }
+      },
+      "retired": false
+    },
+    {
+      "id": "teriyaki-salmon-sushi-rice-sesame-cucumber",
+      "name": "Quick Teriyaki Salmon with Sushi Rice, Broccoli & Sesame Cucumbers",
+      "cuisine": "Japanese",
+      "meal_type": "dinner",
+      "added_date": "2026-12-06",
+      "source_account": "Above Kitch (Claude)",
+      "prep": "10 min",
+      "cook": "15 min",
+      "total": "25 min",
+      "spice_level": "None (Austin adds sriracha)",
+      "tags": [
+        "air-fryer",
+        "claude-built",
+        "fish",
+        "high-protein",
+        "omega-3",
+        "quick",
+        "rice-cooker",
+        "salmon",
+        "winter-2026"
+      ],
+      "equipment": "Air fryer, rice cooker, small saucepan",
+      "macro_strings": {
+        "austin": "940 cal | 71g P | 36g F | 80g C",
+        "cameron": "645 cal | 45g P | 30g F | 48g C"
+      },
+      "macros": {
+        "austin": {
+          "cal": 940,
+          "p": 71,
+          "f": 36,
+          "c": 80
+        },
+        "cameron": {
+          "cal": 645,
+          "p": 45,
+          "f": 30,
+          "c": 48
+        }
+      },
+      "ingredients": [
+        {
+          "name": "Atlantic salmon (on hand), thawed",
+          "qty": "~1 lb (Austin 10 oz, Cameron 6 oz)"
+        },
+        {
+          "name": "Sushi rice (on hand)",
+          "qty": "3/4 cup dry"
+        },
+        {
+          "name": "Soy sauce",
+          "qty": "3 tbsp"
+        },
+        {
+          "name": "Honey",
+          "qty": "1 1/2 tbsp"
+        },
+        {
+          "name": "Rice vinegar",
+          "qty": "1 tbsp + 1 tbsp for cucumber"
+        },
+        {
+          "name": "Garlic + fresh ginger, grated",
+          "qty": "1 clove + 1 tsp"
+        },
+        {
+          "name": "Cornstarch or flour",
+          "qty": "1/2 tsp"
+        },
+        {
+          "name": "Broccoli florets",
+          "qty": "1 crown"
+        },
+        {
+          "name": "English cucumber, thinly sliced",
+          "qty": "1"
+        },
+        {
+          "name": "Sesame oil",
+          "qty": "1 tsp"
+        },
+        {
+          "name": "Eggs (jammy, 7 min)",
+          "qty": "Austin 1, Cameron 1"
+        },
+        {
+          "name": "Scallions",
+          "qty": "to finish"
+        },
+        {
+          "name": "Avocado (Cameron only)",
+          "qty": "1/4"
+        }
+      ],
+      "instructions": [
+        "Rinse the sushi rice and cook it in the rice cooker.",
+        "Simmer soy, honey, 1 tbsp rice vinegar, garlic, ginger and cornstarch 2 minutes until glossy (no mirin in the house: honey + vinegar stand in).",
+        "Brush the salmon with half the glaze and air fry at 400F for 9-10 minutes; add the broccoli to the basket for the last 6.",
+        "Toss the cucumber with the other 1 tbsp rice vinegar, sesame oil and a pinch of sugar and salt.",
+        "Plate rice, salmon, broccoli, cucumber and a halved jammy egg; spoon the rest of the glaze over and add scallions."
+      ],
+      "cameron_note": "6 oz salmon, 1/3 cup rice, broccoli, cucumbers, 1 jammy egg, 1/4 avocado.",
+      "austin_note": "10 oz salmon, 3/4 cup rice, broccoli, cucumbers, 1 jammy egg, sriracha.",
+      "history": {
+        "first_used": "2026-12-06",
+        "last_used": "2026-12-06",
+        "times_made": 0,
+        "ratings": [],
+        "avg_rating": {
+          "austin": null,
+          "cameron": null,
+          "combined": null
+        }
+      },
+      "retired": false
+    },
+    {
+      "id": "smoked-pork-butt-apple-cabbage-slaw-sweet-potato",
+      "name": "Smoked Pork Butt with Apple-Cabbage Slaw & Baked Sweet Potato",
+      "cuisine": "American BBQ",
+      "meal_type": "dinner",
+      "added_date": "2026-12-06",
+      "source_account": "Above Kitch (Claude)",
+      "prep": "20 min",
+      "cook": "8-9 hr",
+      "total": "~9 hr (mostly passive)",
+      "spice_level": "Mild rub (Austin adds cayenne or hot sauce)",
+      "tags": [
+        "batch-friendly",
+        "budget",
+        "butcherbox",
+        "claude-built",
+        "freezer-friendly",
+        "high-protein",
+        "pork",
+        "smoker",
+        "winter-2026"
+      ],
+      "equipment": "Smoker, vacuum sealer",
+      "macro_strings": {
+        "austin": "865 cal | 76g P | 30g F | 64g C",
+        "cameron": "610 cal | 52g P | 22g F | 46g C"
+      },
+      "macros": {
+        "austin": {
+          "cal": 865,
+          "p": 76,
+          "f": 30,
+          "c": 64
+        },
+        "cameron": {
+          "cal": 610,
+          "p": 52,
+          "f": 22,
+          "c": 46
+        }
+      },
+      "serving_note": "4 lb raw yields ~2.2 lb pulled. Saturday eats ~15 oz; vacuum seal the rest in 7-8 oz bags for week 2.",
+      "storage_note": "Pulled pork: fridge 4 days; vacuum-sealed and frozen 3 months.",
+      "keeps": "4 days",
+      "freezes": "Yes, 3 months (vacuum sealed, with a spoon of the juices).",
+      "ingredients": [
+        {
+          "name": "Pork butt (on hand), thawed",
+          "qty": "4 lb"
+        },
+        {
+          "name": "Dijon mustard (binder)",
+          "qty": "2 tbsp"
+        },
+        {
+          "name": "Rub: brown sugar, smoked paprika, kosher salt, black pepper, garlic powder, onion powder, cumin",
+          "qty": "2 tbsp + 2 tbsp + 1 1/2 tbsp + 1 tbsp + 2 tsp + 2 tsp + 1 tsp"
+        },
+        {
+          "name": "Red wine vinegar + water (spritz)",
+          "qty": "1/4 cup + 1/4 cup"
+        },
+        {
+          "name": "Wood chunks or pellets (apple or cherry)",
+          "qty": "check supply"
+        },
+        {
+          "name": "BBQ sauce (pantry)",
+          "qty": "Austin 2 tbsp, Cameron 1 tbsp"
+        },
+        {
+          "name": "Green cabbage, shredded",
+          "qty": "1/2 small head"
+        },
+        {
+          "name": "Apple, matchsticks",
+          "qty": "1"
+        },
+        {
+          "name": "Carrot, grated",
+          "qty": "1"
+        },
+        {
+          "name": "Slaw dressing: Greek yogurt, red wine vinegar, Dijon, honey",
+          "qty": "1/3 cup + 2 tbsp + 1 tsp + 1 tsp"
+        },
+        {
+          "name": "Sweet potatoes",
+          "qty": "2 (Austin 5 oz, Cameron 3 oz)"
+        }
+      ],
+      "instructions": [
+        "Friday night: pat the pork dry, smear with Dijon, coat heavily with the rub and leave it uncovered on a rack in the fridge.",
+        "Saturday ~7am: smoker to 250F. Smoke fat-side up; spritz every hour after the first 3.",
+        "When the bark is set and it stalls around 160-165F (~5 hr), wrap tightly in foil with a splash of the spritz.",
+        "Pull at 200-203F internal (probably 3-4 pm) and rest wrapped 45-60 minutes in a cooler or the off oven.",
+        "Meanwhile bake the sweet potatoes at 400F for 45-50 minutes, and toss the slaw.",
+        "Shred, discard fat, and toss with a little of the juices. Serve with slaw, sweet potato and BBQ sauce on the side.",
+        "Vacuum seal the leftovers in 7-8 oz portions and label them for week 2."
+      ],
+      "batch_note": "The leftovers are week 2's protein bank: ~20 oz pulled pork = 2-3 meals.",
+      "cameron_note": "6 oz pulled pork, 1 tbsp sauce, 1 cup slaw, half a small sweet potato.",
+      "austin_note": "9 oz pulled pork (lean pieces), 2 tbsp sauce, 1 cup slaw, 5 oz sweet potato.",
+      "history": {
+        "first_used": "2026-12-06",
+        "last_used": "2026-12-06",
+        "times_made": 0,
+        "ratings": [],
+        "avg_rating": {
+          "austin": null,
+          "cameron": null,
+          "combined": null
+        }
+      },
+      "retired": false
+    },
+    {
+      "id": "orange-date-chia-yogurt-cups",
+      "name": "Orange-Date Chia Yogurt Cups (grab-and-go)",
+      "cuisine": "American",
+      "meal_type": "breakfast",
+      "added_date": "2026-12-06",
+      "source_account": "Above Kitch (Claude)",
+      "prep": "10 min (makes 5)",
+      "cook": "0",
+      "total": "10 min + overnight set",
+      "spice_level": "None",
+      "tags": [
+        "breakfast",
+        "budget",
+        "claude-built",
+        "grab-and-go",
+        "high-protein",
+        "meal-prep",
+        "no-cook",
+        "vegetarian",
+        "winter-2026"
+      ],
+      "equipment": "5 jars or deli containers",
+      "macro_strings": {
+        "austin": "330 cal | 22g P | 9g F | 42g C",
+        "cameron": "325 cal | 22g P | 8g F | 42g C"
+      },
+      "macros": {
+        "austin": {
+          "cal": 330,
+          "p": 22,
+          "f": 9,
+          "c": 42
+        },
+        "cameron": {
+          "cal": 325,
+          "p": 22,
+          "f": 8,
+          "c": 42
+        }
+      },
+      "storage_note": "Lidded jars, fridge.",
+      "keeps": "5 days",
+      "ingredients": [
+        {
+          "name": "Plain nonfat Greek yogurt",
+          "qty": "3 3/4 cups (3/4 cup per cup)"
+        },
+        {
+          "name": "Chia seeds (on hand)",
+          "qty": "5 tbsp"
+        },
+        {
+          "name": "Medjool dates (on hand), chopped",
+          "qty": "5"
+        },
+        {
+          "name": "Oranges (on hand), segmented",
+          "qty": "2 1/2"
+        },
+        {
+          "name": "Honey",
+          "qty": "optional, 1 tsp each"
+        },
+        {
+          "name": "Granola (on hand)",
+          "qty": "2 tbsp per cup, added the morning of"
+        }
+      ],
+      "instructions": [
+        "Stir the chia into the yogurt with a splash of water and a little orange zest.",
+        "Divide among 5 jars. Top with chopped dates and orange segments. Lid and refrigerate.",
+        "Morning of: add 2 tbsp granola so it stays crunchy."
+      ],
+      "cameron_note": "Cameron's weekday breakfast (~325 cal, 22g P). Swap for her egg, sourdough and half avocado any day she has time.",
+      "history": {
+        "first_used": "2026-12-06",
+        "last_used": "2026-12-06",
+        "times_made": 0,
+        "ratings": [],
+        "avg_rating": {
+          "austin": null,
+          "cameron": null,
+          "combined": null
+        }
+      },
+      "retired": false
+    },
+    {
+      "id": "orange-carrot-ginger-turmeric-shots",
+      "name": "Orange-Carrot-Ginger-Turmeric Immunity Shots (blender)",
+      "cuisine": "American",
+      "meal_type": "snack",
+      "added_date": "2026-12-06",
+      "source_account": "Above Kitch (Claude)",
+      "prep": "15 min",
+      "cook": "0",
+      "total": "15 min",
+      "spice_level": "Gentle ginger heat",
+      "tags": [
+        "batch-friendly",
+        "blender",
+        "claude-built",
+        "freezer-friendly",
+        "immunity",
+        "vegan",
+        "vegetarian",
+        "winter",
+        "winter-2026"
+      ],
+      "equipment": "Blender, fine sieve or nut-milk bag",
+      "macro_strings": {
+        "austin": "60 cal | 1g P | 0g F | 14g C (4 oz)",
+        "cameron": "60 cal | 1g P | 0g F | 14g C (4 oz)"
+      },
+      "macros": {
+        "austin": {
+          "cal": 60,
+          "p": 1,
+          "f": 0,
+          "c": 14
+        },
+        "cameron": {
+          "cal": 60,
+          "p": 1,
+          "f": 0,
+          "c": 14
+        }
+      },
+      "serving_note": "Makes ~3 cups (6 x 4 oz). Not counted in the daily macros.",
+      "storage_note": "Glass jars, fridge. Freeze half in an ice-cube tray.",
+      "keeps": "3 days",
+      "freezes": "Yes, 2 months as cubes.",
+      "ingredients": [
+        {
+          "name": "Oranges (on hand), peeled",
+          "qty": "2 1/2"
+        },
+        {
+          "name": "Carrots, chopped",
+          "qty": "4"
+        },
+        {
+          "name": "Fresh ginger",
+          "qty": "2-inch piece"
+        },
+        {
+          "name": "Fresh turmeric (or 1 tsp ground)",
+          "qty": "1-inch piece"
+        },
+        {
+          "name": "Lemon, juiced",
+          "qty": "1/2"
+        },
+        {
+          "name": "Black pepper",
+          "qty": "pinch (helps turmeric absorb)"
+        },
+        {
+          "name": "Cold water",
+          "qty": "3/4 cup"
+        }
+      ],
+      "instructions": [
+        "Blend everything on high 60-90 seconds until completely smooth.",
+        "Strain through a fine sieve, pressing on the pulp (or skip straining for more fiber).",
+        "Shake before drinking."
+      ],
+      "history": {
+        "first_used": "2026-12-06",
+        "last_used": "2026-12-06",
         "times_made": 0,
         "ratings": [],
         "avg_rating": {

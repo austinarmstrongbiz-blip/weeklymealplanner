@@ -1,7 +1,7 @@
 {
   "_about": "What is physically in the house right now, beyond the always-stocked pantry staples (references/pantry_staples.md). The planner uses these first ('shop the freezer before the store') and the grocery list never re-buys them. Update when something arrives or gets used up. Set qty to 0 (don't delete) when gone so history stays readable.",
-  "last_updated": "2026-11-15",
-  "_last_walkthrough": "2026-11-15 voice inventory (basement pantry, kitchen pantry, fridge, freezer). Week-1 (Nov 8) steaks, wings and most ButcherBox were NOT cooked and roll into this week.",
+  "last_updated": "2026-12-06",
+  "_last_walkthrough": "2026-12-06 full inventory from Austin: 'everything I listed is what is on hand'. Anything not on that list is set to 0. Shelf-stable pantry extras are kept (he has 'most pantry items').",
   "butcherbox": {
     "plan": "Signature Box, Medium",
     "cadence": "every 4 weeks (Nov 2 order → next processes Nov 30)",
@@ -12,27 +12,28 @@
       "arrives": "2026-11-03 to 2026-11-06"
     },
     "next_processes": "2026-11-30",
-    "customize_by": "2026-11-29 (reminder on Google Calendar 2026-11-23)"
+    "customize_by": "2026-11-29 (reminder on Google Calendar 2026-11-23)",
+    "notes_2026_12_06": "Nov 30 box status unknown; the Dec 6 freezer list (pork butt, sirloin cap, shoulder roast, 3 lb thighs, salmon) likely includes it."
   },
   "thawed_now": [
     {
       "id": "th-chicken-breast",
       "name": "Chicken breasts (thawed)",
-      "qty": "2",
+      "qty": 0,
       "source": "voice inventory 2026-11-15",
-      "status": "on_hand",
+      "status": "used_up",
       "storage": "fridge",
       "thawed_by": "2026-11-15",
       "use_by": "2026-11-17",
       "note": "Cook by Tue Nov 17.",
-      "reserved_for": "Nov 15 plan: Gruyère chicken (Tue)"
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "th-ground-lamb",
       "name": "Ground lamb (thawed)",
-      "qty": "1 pack (~1 lb, verify)",
+      "qty": 0,
       "source": "voice inventory 2026-11-15",
-      "status": "on_hand",
+      "status": "used_up",
       "storage": "fridge",
       "thawed_by": "2026-11-15",
       "use_by": "2026-11-16",
@@ -42,26 +43,26 @@
         "lamb ragu"
       ],
       "note": "Ground meat: cook within 1–2 days of thawing.",
-      "reserved_for": "Nov 15 plan: kofta (Sun prep)"
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "th-steak",
       "name": "Steak, possibly skirt or flat iron (thawed)",
-      "qty": "1 pack (verify cut)",
+      "qty": 0,
       "source": "voice inventory 2026-11-15",
-      "status": "on_hand",
+      "status": "used_up",
       "storage": "fridge",
       "thawed_by": "2026-11-15",
       "use_by": "2026-11-18",
       "note": "Probably one of the Nov ButcherBox flat irons. Cook by Wed.",
-      "reserved_for": "Nov 15 plan: seared Sunday → Austin lunch jars Mon–Wed"
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "th-italian-sausage",
       "name": "Italian sausage links (thawed)",
-      "qty": "2 links",
+      "qty": 0,
       "source": "voice inventory 2026-11-15",
-      "status": "on_hand",
+      "status": "used_up",
       "storage": "fridge",
       "thawed_by": "2026-11-15",
       "use_by": "2026-11-17",
@@ -69,19 +70,19 @@
         "spicy marinara pasta",
         "sausage and kale soup"
       ],
-      "reserved_for": "Nov 15 plan: spicy ragù (Sun prep → Wed)"
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "th-salmon",
       "name": "Salmon (thawed)",
-      "qty": "1 pack (verify count)",
+      "qty": 0,
       "source": "voice inventory 2026-11-15",
-      "status": "on_hand",
+      "status": "used_up",
       "storage": "fridge",
       "thawed_by": "2026-11-15",
       "use_by": "2026-11-16",
       "note": "Fish: cook within 1–2 days. Sun or Mon dinner.",
-      "reserved_for": "Nov 15 plan: miso salmon (Mon)"
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     }
   ],
   "freezer": [
@@ -109,14 +110,14 @@
         "Korean beef bowls"
       ],
       "source_verified": "voice inventory 2026-11-15",
-      "reserved_for": "Nov 15 plan: all 2 lb → 1 lb kofta + 1 lb ragù (cold-water thaw Sun)"
+      "reserved_for": "Dec 6 plan: big-batch chili (Sun, cold-water thaw)"
     },
     {
       "id": "bb-flat-iron",
       "name": "Grass-fed flat iron steaks",
       "source": "ButcherBox 2026-11",
-      "qty": "1 steak in freezer (+ possibly the thawed one in the fridge)",
-      "status": "on_hand",
+      "qty": 0,
+      "status": "used_up",
       "thaw": "24 hr in fridge",
       "macros_per_4oz_raw": {
         "cal": 180,
@@ -132,14 +133,15 @@
         "sliced steak grain bowls"
       ],
       "notes": "Cook hot and fast to medium-rare, rest, and slice against the grain. A 6 oz steak is exactly one Cameron dinner portion with leftovers for lunch, or half an Austin portion.",
-      "source_verified": "voice inventory 2026-11-15"
+      "source_verified": "voice inventory 2026-11-15",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "bb-ribeye",
       "name": "Grain-finished ribeye",
       "source": "ButcherBox 2026-11",
-      "qty": "1 x 14 oz",
-      "status": "on_hand",
+      "qty": 0,
+      "status": "used_up",
       "thaw": "24-36 hr in fridge",
       "macros_per_4oz_raw": {
         "cal": 290,
@@ -154,7 +156,7 @@
       ],
       "notes": "Fattiest cut in the box. Best as a split 'treat' dinner (two portions sliced), not an everyday macro protein.",
       "source_verified": "voice inventory 2026-11-15",
-      "reserved_for": "Free for the Nov 22 cycle"
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "frz-ny-strip",
@@ -168,14 +170,14 @@
         "steak salad",
         "sliced steak for breakfast"
       ],
-      "reserved_for": "Nov 15 plan: smoker night (Sat); pull Thu night"
+      "reserved_for": "Dec 6 plan: Wed dinner (pull Mon night)"
     },
     {
       "id": "bb-steak-strips",
       "name": "Beef strips (fajita/stir-fry)",
       "source": "ButcherBox 2026-11",
-      "qty": "1 lb",
-      "status": "on_hand",
+      "qty": 0,
+      "status": "used_up",
       "thaw": "12-24 hr in fridge",
       "macros_per_4oz_raw": {
         "cal": 170,
@@ -192,14 +194,14 @@
       ],
       "notes": "Pre-cut, so it's the fastest weeknight protein. Marinate straight from thawed.",
       "source_verified": "voice inventory 2026-11-15",
-      "reserved_for": "Nov 15 plan: coconut-lime beef (Fri); pull Thu morning"
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "bb-chicken-wings",
       "name": "Organic free-range chicken wings",
       "source": "ButcherBox 2026-11",
-      "qty": "~3 lb",
-      "status": "on_hand",
+      "qty": 0,
+      "status": "used_up",
       "thaw": "24 hr in fridge",
       "macros_per_4oz_raw_with_skin": {
         "cal": 250,
@@ -216,14 +218,14 @@
       ],
       "notes": "Low protein per calorie (lots of bone and skin). Use as a fun dinner paired with a big high-protein side, or as a game-day meal. Save the tips in a freezer bag for stock.",
       "source_verified": "voice inventory 2026-11-15",
-      "reserved_for": "Free for the Nov 22 cycle / game day"
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "bb-italian-sausage",
       "name": "Crate-free Italian sausage links",
       "source": "ButcherBox 2026-11",
-      "qty": "4 links (frozen) + 2 thawed in fridge",
-      "status": "on_hand",
+      "qty": 0,
+      "status": "used_up",
       "thaw": "24 hr in fridge, or slice from frozen",
       "macros_per_4oz_raw": {
         "cal": 320,
@@ -240,12 +242,12 @@
       ],
       "notes": "Higher fat, so treat it as a flavor base, not the main protein. 1 lb of sausage stretched with beans or greens feeds four portions. Pair with chicken or turkey to hit protein.",
       "source_verified": "voice inventory 2026-11-15",
-      "reserved_for": "2 thawed links → ragù; 4 frozen links free for Nov 22 cycle"
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "frz-tilapia",
       "name": "Tilapia fillets",
-      "qty": "\"a bunch\" (was 8 × 4 oz)",
+      "qty": "2 lb",
       "source": "voice pantry log 2026-11-05",
       "status": "on_hand",
       "thaw": "Thaws in 30 min in cold water",
@@ -257,7 +259,7 @@
       ],
       "note": "Biggest protein backlog here. Use 2–3 meals this cycle. 4 oz = Cameron dinner portion; Austin needs 2 fillets.",
       "source_verified": "voice inventory 2026-11-15",
-      "reserved_for": "Free for the Nov 22 cycle (Cameron dinners)"
+      "reserved_for": "Dec 6 plan: 1 lb Thu dinner (pull Wed night); 1 lb week 2"
     },
     {
       "id": "frz-chicken-thighs-bonein",
@@ -269,14 +271,15 @@
       "good_for": [
         "roast or smoke for Cameron (1 thigh ≈ 1 dinner)"
       ],
-      "source_verified": "voice inventory 2026-11-15"
+      "source_verified": "voice inventory 2026-11-15",
+      "reserved_for": "Week 2 (Dec 13)"
     },
     {
       "id": "frz-pepper-blend",
       "name": "Organic three-pepper blend",
-      "qty": "1+ bag",
+      "qty": 0,
       "source": "voice pantry log 2026-11-05",
-      "status": "on_hand",
+      "status": "used_up",
       "good_for": [
         "stir fry",
         "sheet-pan",
@@ -285,7 +288,7 @@
       ],
       "note": "Can replace fresh bell peppers in cooked dishes, so skip buying peppers for those.",
       "source_verified": "voice inventory 2026-11-15",
-      "reserved_for": "Nov 15 plan: 2 cups → Fri coconut-lime beef"
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "frz-sockeye",
@@ -316,136 +319,195 @@
     {
       "id": "frz-chipotle",
       "name": "Chipotle peppers in adobo",
-      "qty": "partial can",
+      "qty": 0,
       "source": "voice pantry log 2026-11-05",
-      "status": "unconfirmed",
+      "status": "used_up",
       "good_for": [
         "chipotle crema",
         "marinades"
       ],
       "note": "Cameron is less into Mexican: use as a smoky heat, not a taco night.",
-      "note_2026_11_15": "Not mentioned in the Nov 15 walkthrough. Confirm before planning around it."
+      "note_2026_11_15": "Not mentioned in the Nov 15 walkthrough. Confirm before planning around it.",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "frz-edamame",
       "name": "Edamame (shelled)",
-      "qty": "½ bag",
+      "qty": 0,
       "source": "voice pantry log 2026-11-05",
-      "status": "unconfirmed",
+      "status": "used_up",
       "good_for": [
         "lunch bowls",
         "sesame-ginger chicken edamame bowl"
       ],
-      "note_2026_11_15": "Not mentioned in the Nov 15 walkthrough. Confirm before planning around it."
+      "note_2026_11_15": "Not mentioned in the Nov 15 walkthrough. Confirm before planning around it.",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "frz-lima",
       "name": "Baby lima beans",
-      "qty": "½ bag",
+      "qty": 0,
       "source": "voice pantry log 2026-11-05",
-      "status": "unconfirmed",
+      "status": "used_up",
       "good_for": [
         "succotash",
         "soups"
       ],
-      "note_2026_11_15": "Not mentioned in the Nov 15 walkthrough. Confirm before planning around it."
+      "note_2026_11_15": "Not mentioned in the Nov 15 walkthrough. Confirm before planning around it.",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "frz-peas",
       "name": "Peas",
-      "qty": "¼ bag",
+      "qty": 0,
       "source": "voice pantry log 2026-11-05",
-      "status": "unconfirmed",
+      "status": "used_up",
       "good_for": [
         "fried rice",
         "risotto",
         "pasta"
       ],
-      "note_2026_11_15": "Not mentioned in the Nov 15 walkthrough. Confirm before planning around it."
+      "note_2026_11_15": "Not mentioned in the Nov 15 walkthrough. Confirm before planning around it.",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "frz-corn",
       "name": "Corn",
-      "qty": "1 bag",
+      "qty": 0,
       "source": "voice pantry log 2026-11-05",
-      "status": "unconfirmed",
+      "status": "used_up",
       "good_for": [
         "fried rice",
         "chowder",
         "salads"
       ],
-      "note_2026_11_15": "Not mentioned in the Nov 15 walkthrough. Confirm before planning around it."
+      "note_2026_11_15": "Not mentioned in the Nov 15 walkthrough. Confirm before planning around it.",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "frz-veg-assorted",
       "name": "Assorted frozen veggies",
-      "qty": "various",
+      "qty": 0,
       "source": "voice pantry log 2026-11-05",
-      "status": "unconfirmed",
+      "status": "used_up",
       "note": "List them next time you open the freezer.",
-      "note_2026_11_15": "Not mentioned in the Nov 15 walkthrough. Confirm before planning around it."
+      "note_2026_11_15": "Not mentioned in the Nov 15 walkthrough. Confirm before planning around it.",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "frz-bacon",
       "name": "Bacon",
-      "qty": "some",
+      "qty": 0,
       "source": "voice pantry log 2026-11-05",
-      "status": "unconfirmed",
+      "status": "used_up",
       "note": "Freezer (confirmed Nov 5).",
-      "note_2026_11_15": "Not mentioned in the Nov 15 walkthrough. Confirm before planning around it."
+      "note_2026_11_15": "Not mentioned in the Nov 15 walkthrough. Confirm before planning around it.",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "frz-bank-burritos",
       "name": "Freezer bank: breakfast burritos (Nov 8)",
-      "qty": "6",
+      "qty": 0,
       "source": "voice inventory 2026-11-15",
-      "status": "on_hand",
+      "status": "used_up",
       "note": "Confirmed made (Nov 15).",
-      "reserved_for": "Nov 15 plan: Cameron breakfasts Mon–Sat (all 6)"
+      "note_2026_12_06": "Not on the Dec 6 inventory."
+    },
+    {
+      "id": "frz-chicken-thighs-3lb",
+      "name": "Bone-in skin-on chicken thighs",
+      "qty": "3 lb (~8)",
+      "status": "on_hand",
+      "source": "Dec 6 inventory",
+      "thaw": "Fridge, ~2 days",
+      "reserved_for": "Dec 6 plan: Tue Thai thighs + Thu/Fri lunches (pulled Sun)"
+    },
+    {
+      "id": "frz-pork-butt",
+      "name": "Pork butt",
+      "qty": "4 lb",
+      "status": "on_hand",
+      "source": "Dec 6 inventory",
+      "thaw": "Fridge, ~4 days",
+      "reserved_for": "Dec 6 plan: smoked Sat (pulled Sun); leftovers vacuum sealed for week 2"
+    },
+    {
+      "id": "frz-atlantic-salmon",
+      "name": "Atlantic salmon fillets",
+      "qty": "2 lb",
+      "status": "on_hand",
+      "source": "Dec 6 inventory",
+      "thaw": "Fridge overnight",
+      "reserved_for": "Dec 6 plan: ~1 lb Mon (pulled Sun), ~1 lb Fri (pull Thu night)"
+    },
+    {
+      "id": "frz-sirloin-cap",
+      "name": "Beef top sirloin cap (picanha)",
+      "qty": "1",
+      "status": "on_hand",
+      "source": "Dec 6 inventory",
+      "thaw": "Fridge, 1-2 days",
+      "reserved_for": "Week 2 (Dec 13)"
+    },
+    {
+      "id": "frz-beef-shoulder-roast",
+      "name": "Beef shoulder roast",
+      "qty": "1",
+      "status": "on_hand",
+      "source": "Dec 6 inventory",
+      "thaw": "Fridge, 2-3 days",
+      "good_for": [
+        "crock-pot pot roast",
+        "braise"
+      ],
+      "reserved_for": "Week 2 (Dec 13): crock-pot pot roast"
     }
   ],
   "fridge": [
     {
       "id": "fr-eggs",
       "name": "Eggs",
-      "qty": "some",
+      "qty": 0,
       "source": "voice inventory 2026-11-15",
-      "status": "on_hand"
+      "status": "used_up",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "fr-egg-whites",
       "name": "Liquid egg whites",
-      "qty": "1 carton",
+      "qty": 0,
       "source": "voice inventory 2026-11-15",
-      "status": "on_hand"
+      "status": "used_up",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "fr-greek-yogurt",
       "name": "Nonfat Greek yogurt (plain)",
-      "qty": "some",
+      "qty": "1 open tub",
       "source": "voice inventory 2026-11-15",
       "status": "on_hand",
-      "reserved_for": "Nov 15 plan: tzatziki + slaw dressing"
+      "reserved_for": "Dec 6 plan (plus 2 x 32 oz bought)"
     },
     {
       "id": "fr-cottage-cheese",
       "name": "Cottage cheese",
-      "qty": "some",
+      "qty": 0,
       "source": "voice inventory 2026-11-15",
-      "status": "on_hand"
+      "status": "used_up",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "fr-heavy-cream",
       "name": "Heavy cream",
-      "qty": "some",
+      "qty": 0,
       "source": "voice inventory 2026-11-15",
-      "status": "on_hand",
-      "reserved_for": "Nov 15 plan: béchamel (Tue) + Cameron ragù"
+      "status": "used_up",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "fr-feta",
       "name": "Feta",
-      "qty": "a lot",
+      "qty": "some",
       "source": "voice pantry log 2026-11-05",
       "status": "on_hand",
       "good_for": [
@@ -454,76 +516,82 @@
         "salads"
       ],
       "source_verified": "voice inventory 2026-11-15",
-      "reserved_for": "Nov 15 plan: kofta, salad, lunches, tuna"
+      "reserved_for": "Dec 6 plan: tuna base, Mon salmon, Thu tilapia"
     },
     {
       "id": "fr-gruyere",
       "name": "Gruyère",
-      "qty": "1 piece (left from the Nov 8 Gruyère chicken plan)",
+      "qty": "some",
       "source": "voice inventory 2026-11-15",
       "status": "on_hand",
-      "reserved_for": "Nov 15 plan: Gruyère chicken (Tue) + ragù/gnocchi topping"
+      "reserved_for": "Dec 6 plan: chili + Wed gnocchi"
     },
     {
       "id": "fr-tomatoes",
       "name": "Tomatoes",
-      "qty": "several",
+      "qty": 0,
       "source": "voice inventory 2026-11-15",
-      "status": "on_hand",
-      "use_window": "early"
+      "status": "used_up",
+      "use_window": "early",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "fr-calabrian",
       "name": "Calabrian chili (jar)",
       "qty": "1 jar",
       "source": "voice inventory 2026-11-15",
-      "status": "on_hand",
+      "status": "unconfirmed",
       "keeps": "months",
       "good_for": [
         "Austin heat on eggs",
         "spicy vodka/marinara",
         "chili crisp sub"
-      ]
+      ],
+      "note_2026_12_06": "Jarred condiment, not mentioned Dec 6. Verify before planning around it."
     },
     {
       "id": "fr-yonki",
       "name": "\"Yonki\" (unclear from voice note: confirm what this is)",
-      "qty": "?",
+      "qty": 0,
       "source": "voice inventory 2026-11-15",
-      "status": "unconfirmed"
+      "status": "used_up",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "fr-lemons",
       "name": "Lemons",
-      "qty": "some",
+      "qty": 0,
       "source": "voice inventory 2026-11-15",
-      "status": "on_hand",
-      "use_window": "late"
+      "status": "used_up",
+      "use_window": "late",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "fr-limes",
       "name": "Limes",
-      "qty": "some",
+      "qty": 0,
       "source": "voice inventory 2026-11-15",
-      "status": "on_hand",
-      "use_window": "mid"
+      "status": "used_up",
+      "use_window": "mid",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "fr-green-apples",
       "name": "Green apples",
-      "qty": "a bunch",
+      "qty": 0,
       "source": "voice inventory 2026-11-15",
-      "status": "on_hand",
+      "status": "used_up",
       "use_window": "late",
-      "reserved_for": "Nov 15 plan: Sat slaw + Thu–Sat tuna base"
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "fr-avocado",
       "name": "Avocados (Cameron only)",
-      "qty": "2",
+      "qty": 0,
       "source": "voice inventory 2026-11-15",
-      "status": "on_hand",
-      "use_window": "early"
+      "status": "used_up",
+      "use_window": "early",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "fr-dates",
@@ -531,61 +599,66 @@
       "qty": "partial bag",
       "source": "voice pantry log 2026-11-05",
       "status": "on_hand",
-      "source_verified": "voice inventory 2026-11-15"
+      "source_verified": "voice inventory 2026-11-15",
+      "reserved_for": "Dec 6 plan: chia cups"
     },
     {
       "id": "fr-kale",
       "name": "Kale",
-      "qty": "1 big bunch",
+      "qty": 0,
       "source": "voice inventory 2026-11-15",
-      "status": "on_hand",
+      "status": "used_up",
       "use_window": "mid",
-      "reserved_for": "Nov 15 plan: lunches, Gruyère chicken, ragù, Sat slaw"
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "fr-cucumbers",
       "name": "Cucumbers (large)",
-      "qty": "3",
+      "qty": 0,
       "source": "voice inventory 2026-11-15",
-      "status": "on_hand",
+      "status": "used_up",
       "use_window": "early",
-      "reserved_for": "Nov 15 plan: tzatziki, Greek salad, lunches, Mon salmon"
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "fr-scallions",
       "name": "Green onions",
-      "qty": "1 bunch",
+      "qty": 0,
       "source": "voice pantry log 2026-11-05",
-      "status": "on_hand",
+      "status": "used_up",
       "use_window": "early",
       "note": "Confirmed Nov 15.",
-      "source_verified": "voice inventory 2026-11-15"
+      "source_verified": "voice inventory 2026-11-15",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "fr-garlic-peeled",
       "name": "Peeled garlic",
-      "qty": "1 container",
+      "qty": 0,
       "source": "voice inventory 2026-11-15",
-      "status": "on_hand"
+      "status": "used_up",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "fr-chives",
       "name": "Chives",
-      "qty": "some",
+      "qty": 0,
       "source": "voice pantry log 2026-11-05",
-      "status": "on_hand",
+      "status": "used_up",
       "use_window": "early",
-      "source_verified": "voice inventory 2026-11-15"
+      "source_verified": "voice inventory 2026-11-15",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "fr-arugula",
       "name": "Baby arugula",
-      "qty": "some left",
+      "qty": 0,
       "source": "voice pantry log 2026-11-05",
-      "status": "on_hand",
+      "status": "used_up",
       "use_window": "early",
       "note": "Use first, by Mon/Tue.",
-      "source_verified": "voice inventory 2026-11-15"
+      "source_verified": "voice inventory 2026-11-15",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "fr-cooked-bfast-sausage",
@@ -600,32 +673,34 @@
     {
       "id": "fr-parsley",
       "name": "Parsley",
-      "qty": "1 bunch",
+      "qty": 0,
       "source": "voice pantry log 2026-11-05",
-      "status": "unconfirmed",
+      "status": "used_up",
       "use_window": "early",
       "good_for": [
         "chimichurri",
         "herb yogurt"
       ],
-      "note_2026_11_15": "Not mentioned in the Nov 15 walkthrough. Confirm before planning around it."
+      "note_2026_11_15": "Not mentioned in the Nov 15 walkthrough. Confirm before planning around it.",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "fr-cheddar",
       "name": "Cheddar",
-      "qty": "1 large block",
+      "qty": 0,
       "source": "voice pantry log 2026-11-05",
-      "status": "on_hand",
-      "reserved_for": "Nov 15 plan: Sat smashed potatoes"
+      "status": "used_up",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "fr-miso",
       "name": "White miso",
       "qty": "partial tub",
       "source": "voice pantry log 2026-11-05",
-      "status": "on_hand",
+      "status": "unconfirmed",
       "keeps": "months",
-      "reserved_for": "Nov 15 plan: miso salmon (Mon)"
+      "reserved_for": "Nov 15 plan: miso salmon (Mon)",
+      "note_2026_12_06": "Jarred condiment, not mentioned Dec 6. Verify before planning around it."
     },
     {
       "id": "fr-gnocchi",
@@ -637,59 +712,69 @@
         "sheet-pan gnocchi",
         "gnocchi soup"
       ],
-      "reserved_for": "Nov 15 plan: Austin lunches Thu + Sat (ragù gnocchi)"
+      "reserved_for": "Dec 6 plan: Wed NY strip + crispy gnocchi"
     },
     {
       "id": "fr-tahini",
       "name": "Tahini",
       "qty": "jar",
       "source": "voice pantry log 2026-11-05",
+      "status": "unconfirmed",
+      "reserved_for": "Nov 15 plan: lemon-tahini dressing",
+      "note_2026_12_06": "Jarred condiment, not mentioned Dec 6. Verify before planning around it."
+    },
+    {
+      "id": "fr-oranges",
+      "name": "Oranges",
+      "qty": "5",
       "status": "on_hand",
-      "reserved_for": "Nov 15 plan: lemon-tahini dressing"
+      "source": "Dec 6 inventory",
+      "use_window": "late",
+      "reserved_for": "Dec 6 plan: chia cups + immunity shots"
     }
   ],
   "pantry_extras": [
     {
       "id": "pa-red-onion",
       "name": "Red onion",
-      "qty": "1+",
+      "qty": 0,
       "source": "voice inventory 2026-11-15 (added)",
-      "status": "on_hand",
-      "reserved_for": "Nov 15 plan: quick pickle + Sun salad",
-      "use_window": "late"
+      "status": "used_up",
+      "use_window": "late",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "pa-yellow-onions",
       "name": "Yellow onions",
-      "qty": "several",
+      "qty": 0,
       "source": "voice inventory 2026-11-15 (added)",
-      "status": "on_hand",
-      "reserved_for": "Nov 15 plan: kofta, ragù, Fri stir-fry",
-      "use_window": "late"
+      "status": "used_up",
+      "use_window": "late",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "pa-potatoes",
       "name": "Potatoes",
-      "qty": "plenty",
+      "qty": 0,
       "source": "voice inventory 2026-11-15 (added)",
-      "status": "on_hand",
-      "reserved_for": "Nov 15 plan: ~1½ lb roasted Sun (Tue Gruyère chicken) + 1 lb Sat smashed",
-      "use_window": "late"
+      "status": "used_up",
+      "use_window": "late",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "pa-sweet-potatoes",
       "name": "Sweet potatoes",
-      "qty": "several (cook today)",
+      "qty": 0,
       "source": "voice inventory 2026-11-15 (added)",
-      "status": "on_hand",
-      "reserved_for": "Nov 15 plan: all roasted Sunday → Sun dinner, lunches, Mon, Fri lunch",
+      "status": "used_up",
       "use_window": "early",
-      "note": "Austin: these need cooking today."
+      "note": "Austin: these need cooking today.",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "pa-tuna",
       "name": "Wild tuna, canned",
-      "qty": "~6 cans (all rolled over from last week; verify count)",
+      "qty": "6 cans (+3 bought Dec 6)",
       "source": "voice pantry log 2026-11-05",
       "status": "on_hand",
       "good_for": [
@@ -698,7 +783,7 @@
         "poke-style rice bowl"
       ],
       "source_verified": "voice inventory 2026-11-15",
-      "reserved_for": "Nov 15 plan: all ~6 cans → Cameron's lunches Mon–Sat"
+      "reserved_for": "Dec 6 plan: Sun lunch, Cameron Mon-Thu, Sat lunch"
     },
     {
       "id": "pa-coconut-milk",
@@ -706,7 +791,7 @@
       "qty": "2 cans",
       "source": "voice inventory 2026-11-15",
       "status": "on_hand",
-      "reserved_for": "Nov 15 plan: coconut rice + coconut-lime sauce (Fri)"
+      "reserved_for": "Dec 6 plan: 2x coconut-lime marinade (half frozen); rest week 2"
     },
     {
       "id": "pa-chicken-stock",
@@ -775,11 +860,12 @@
     {
       "id": "pa-sourdough",
       "name": "Sourdough bread",
-      "qty": "½ loaf",
+      "qty": 0,
       "source": "voice inventory 2026-11-15",
-      "status": "on_hand",
+      "status": "used_up",
       "use_window": "early",
-      "note": "Freeze slices if it won't be finished by Wed."
+      "note": "Freeze slices if it won't be finished by Wed.",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "pa-protein-pasta",
@@ -805,7 +891,8 @@
       "qty": "1 can",
       "source": "voice pantry log 2026-11-05",
       "status": "on_hand",
-      "source_verified": "voice inventory 2026-11-15"
+      "source_verified": "voice inventory 2026-11-15",
+      "reserved_for": "Dec 6 plan: chili"
     },
     {
       "id": "pa-sweet-peas-can",
@@ -813,7 +900,8 @@
       "qty": "1 can",
       "source": "voice pantry log 2026-11-05",
       "status": "on_hand",
-      "source_verified": "voice inventory 2026-11-15"
+      "source_verified": "voice inventory 2026-11-15",
+      "reserved_for": "Dec 6 plan: Wed gnocchi"
     },
     {
       "id": "pa-cannellini",
@@ -822,7 +910,7 @@
       "source": "voice pantry log 2026-11-05",
       "status": "on_hand",
       "source_verified": "voice inventory 2026-11-15",
-      "reserved_for": "Nov 15 plan: tuna base"
+      "reserved_for": "Dec 6 plan: tuna base"
     },
     {
       "id": "pa-sushi-rice",
@@ -830,7 +918,8 @@
       "qty": "some",
       "source": "voice pantry log 2026-11-05",
       "status": "on_hand",
-      "source_verified": "voice inventory 2026-11-15"
+      "source_verified": "voice inventory 2026-11-15",
+      "reserved_for": "Dec 6 plan: Fri teriyaki salmon"
     },
     {
       "id": "pa-hot-pasta-sauce",
@@ -860,15 +949,17 @@
         "risotto (miso-mushroom, lemon pea)",
         "arancini"
       ],
-      "source_verified": "voice inventory 2026-11-15"
+      "source_verified": "voice inventory 2026-11-15",
+      "reserved_for": "Week 2 risotto (tentative)"
     },
     {
       "id": "pa-artichoke",
       "name": "Artichoke hearts",
-      "qty": "1 jar/can",
+      "qty": 0,
       "source": "voice pantry log 2026-11-05",
-      "status": "unconfirmed",
-      "note_2026_11_15": "Not mentioned in the Nov 15 walkthrough. Confirm before planning around it."
+      "status": "used_up",
+      "note_2026_11_15": "Not mentioned in the Nov 15 walkthrough. Confirm before planning around it.",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "pa-almonds",
@@ -914,16 +1005,18 @@
       "name": "Honey granola",
       "qty": "lots",
       "source": "voice pantry log 2026-11-05",
-      "status": "unconfirmed",
-      "note_2026_11_15": "Not mentioned in the Nov 15 walkthrough. Confirm before planning around it."
+      "status": "on_hand",
+      "note_2026_11_15": "Not mentioned in the Nov 15 walkthrough. Confirm before planning around it.",
+      "reserved_for": "Cameron chia cups"
     },
     {
       "id": "pa-corn-tortillas",
       "name": "Corn tortillas",
-      "qty": "1 pack",
+      "qty": 0,
       "source": "voice pantry log 2026-11-05",
-      "status": "unconfirmed",
-      "note_2026_11_15": "Not mentioned in the Nov 15 walkthrough. Confirm before planning around it."
+      "status": "used_up",
+      "note_2026_11_15": "Not mentioned in the Nov 15 walkthrough. Confirm before planning around it.",
+      "note_2026_12_06": "Not on the Dec 6 inventory."
     },
     {
       "id": "pa-rice-ramen",
@@ -956,6 +1049,14 @@
       "source": "voice pantry log 2026-11-05",
       "status": "unconfirmed",
       "note_2026_11_15": "Not mentioned in the Nov 15 walkthrough. Confirm before planning around it."
+    },
+    {
+      "id": "pa-chia",
+      "name": "Chia seeds",
+      "qty": "some",
+      "status": "on_hand",
+      "source": "Dec 6 inventory",
+      "reserved_for": "Dec 6 plan: chia cups"
     }
   ]
 }
