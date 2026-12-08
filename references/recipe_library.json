@@ -32092,6 +32092,7 @@
         "component",
         "freezer-friendly",
         "marinade",
+        "vegetarian",
         "winter-2026"
       ],
       "equipment": "Jar or bowl",
@@ -32180,6 +32181,7 @@
         "chicken",
         "claude-built",
         "high-protein",
+        "rice-cooker",
         "sheet-pan",
         "winter-2026"
       ],
@@ -32280,6 +32282,8 @@
         "high-protein",
         "quick",
         "steak",
+        "vegan",
+        "vegetarian",
         "winter-2026",
         "workout-night"
       ],
@@ -32498,6 +32502,7 @@
       "tags": [
         "air-fryer",
         "claude-built",
+        "egg",
         "fish",
         "high-protein",
         "omega-3",
@@ -33103,6 +33108,7 @@
       "total": "11 min",
       "spice_level": "None (Austin adds hot sauce)",
       "tags": [
+        "air-fryer",
         "budget",
         "claude-built",
         "high-protein",
@@ -33165,6 +33171,169 @@
       "history": {
         "first_used": "2026-12-06",
         "last_used": "2026-12-06",
+        "times_made": 0,
+        "ratings": [],
+        "avg_rating": {
+          "austin": null,
+          "cameron": null,
+          "combined": null
+        }
+      },
+      "retired": false
+    },
+    {
+      "id": "roasted-rainbow-crunch-salad",
+      "name": "Roasted Rainbow Crunch Salad",
+      "cuisine": "American",
+      "source_account": "@gabriela_polacek",
+      "source_url": "https://www.instagram.com/reel/DgqtCM4hQeC/",
+      "added_date": "2026-12-08",
+      "meal_type": "side",
+      "prep": "~15 min",
+      "cook": "~30 min",
+      "total": "~55 min",
+      "spice_level": "Mild-Medium",
+      "serving_note": "Serves 4-6 as a side or 2-3 as a light meal. Macros are rough estimates for a generous side portion, not yet measured.",
+      "tags": [
+        "chickpeas",
+        "fall",
+        "holiday",
+        "roasted",
+        "salad",
+        "sheet-pan",
+        "side-dish",
+        "vegetarian"
+      ],
+      "equipment": "Sheet pan, large bowl, small bowl for dressing",
+      "macro_strings": {
+        "austin": "525 cal | 12g P | 30g F | 53g C",
+        "cameron": "350 cal | 8g P | 20g F | 35g C"
+      },
+      "macros": {
+        "austin": {
+          "cal": 525,
+          "p": 12,
+          "f": 30,
+          "c": 53
+        },
+        "cameron": {
+          "cal": 350,
+          "p": 8,
+          "f": 20,
+          "c": 35
+        }
+      },
+      "ingredients": [
+        {
+          "name": "FOR THE SALAD",
+          "qty": null
+        },
+        {
+          "name": "Rainbow carrots, sliced",
+          "qty": "1 1/2 lb"
+        },
+        {
+          "name": "Chickpeas, drained and dried well",
+          "qty": "1 can (15 oz)"
+        },
+        {
+          "name": "Olive oil",
+          "qty": "2 tbsp"
+        },
+        {
+          "name": "Garlic powder",
+          "qty": "1/2 tsp"
+        },
+        {
+          "name": "Sea salt",
+          "qty": "1/2 tsp"
+        },
+        {
+          "name": "Black pepper",
+          "qty": "1/4 tsp"
+        },
+        {
+          "name": "Honeycrisp apple, diced",
+          "qty": "1"
+        },
+        {
+          "name": "Blueberries",
+          "qty": "3/4 cup"
+        },
+        {
+          "name": "Feta, crumbled",
+          "qty": "1/2 cup"
+        },
+        {
+          "name": "Shallot, chopped",
+          "qty": "1 small"
+        },
+        {
+          "name": "Roasted sunflower kernels",
+          "qty": "1/3 cup"
+        },
+        {
+          "name": "Fresh parsley, chopped",
+          "qty": "1/4 cup"
+        },
+        {
+          "name": "FOR THE HONEY CHILI CRISP DRESSING",
+          "qty": null
+        },
+        {
+          "name": "Olive oil",
+          "qty": "3 tbsp"
+        },
+        {
+          "name": "Chili crisp",
+          "qty": "1 tbsp"
+        },
+        {
+          "name": "Lemon juice",
+          "qty": "2 tbsp"
+        },
+        {
+          "name": "Honey",
+          "qty": "1 1/2 tbsp"
+        },
+        {
+          "name": "Whole-grain mustard",
+          "qty": "1 tsp"
+        },
+        {
+          "name": "Lemon zest",
+          "qty": "1 tsp"
+        },
+        {
+          "name": "Garlic, minced",
+          "qty": "1 clove"
+        },
+        {
+          "name": "Smoked paprika",
+          "qty": "1/2 tsp"
+        },
+        {
+          "name": "Sea salt",
+          "qty": "1/4 tsp"
+        },
+        {
+          "name": "Black pepper",
+          "qty": "1/4 tsp"
+        }
+      ],
+      "instructions": [
+        "Heat the oven to 425 F. Slice the carrots, and drain and thoroughly dry the chickpeas (dry chickpeas crisp up).",
+        "Toss the carrots and chickpeas with the olive oil, garlic powder, salt, and pepper. Spread on a sheet pan and roast 25-35 minutes, tossing halfway, until the carrots are tender with caramelized edges and the chickpeas are crisp.",
+        "Let the pan cool uncovered for 10-15 minutes so everything stays crunchy.",
+        "Whisk the dressing: olive oil, chili crisp, lemon juice and zest, honey, mustard, garlic, smoked paprika, salt, and pepper.",
+        "Add the apple, blueberries, feta, shallot, sunflower kernels, and parsley to the roasted mix. Pour the dressing over, toss gently, and serve at room temperature or slightly chilled. Dress right before serving for maximum crunch."
+      ],
+      "batch_note": "Great alongside chicken, salmon, or steak. Swaps from the original: regular carrots for rainbow, firm pear for apple, pomegranate or dried cranberries for blueberries, goat cheese for feta, pumpkin seeds for sunflower kernels, red onion for shallot.",
+      "cameron_note": "The chili crisp dressing brings gentle heat. Halve the chili crisp, or swap it for olive oil with a pinch of chili flakes, for a milder version.",
+      "seasonal_note": "Fall and winter holiday side.",
+      "history": {
+        "first_used": null,
+        "last_used": null,
         "times_made": 0,
         "ratings": [],
         "avg_rating": {
