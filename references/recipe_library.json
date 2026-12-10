@@ -33772,6 +33772,182 @@
         }
       },
       "retired": false
+    },
+    {
+      "id": "korean-fried-chicken-air-fryer",
+      "name": "Korean Fried Chicken (Air Fryer)",
+      "cuisine": "Korean",
+      "source_account": "@ricebenderr_",
+      "source_url": "https://www.instagram.com/reel/DgvBJ7lSLme/",
+      "added_date": "2026-12-10",
+      "meal_type": "dinner",
+      "prep": "~35 min (includes marinating)",
+      "cook": "~15 min",
+      "total": "~50 min",
+      "spice_level": "Medium",
+      "serving_note": "Makes 3 servings at about 459 cal and 37g protein each, per the creator (he notes plus or minus 20-30 cal depending on dredge pickup and oil spray). Cameron's macros estimate a smaller portion. Not yet measured.",
+      "tags": [
+        "air-fryer",
+        "chicken",
+        "chicken-thighs",
+        "fried-chicken",
+        "gochujang",
+        "high-protein",
+        "korean",
+        "spicy"
+      ],
+      "equipment": "Air fryer, wire rack, small pan",
+      "macro_strings": {
+        "austin": "459 cal | 37g P | 15g F | 40g C",
+        "cameron": "305 cal | 25g P | 10g F | 27g C"
+      },
+      "macros": {
+        "austin": {
+          "cal": 459,
+          "p": 37,
+          "f": 15,
+          "c": 40
+        },
+        "cameron": {
+          "cal": 305,
+          "p": 25,
+          "f": 10,
+          "c": 27
+        }
+      },
+      "ingredients": [
+        {
+          "name": "FOR THE CHICKEN",
+          "qty": null
+        },
+        {
+          "name": "Skinless chicken thighs, cut in bite-size cubes",
+          "qty": "500 g"
+        },
+        {
+          "name": "Salt",
+          "qty": "1 tsp"
+        },
+        {
+          "name": "Black pepper",
+          "qty": "1 tsp"
+        },
+        {
+          "name": "Garlic, grated",
+          "qty": "3 cloves"
+        },
+        {
+          "name": "Ginger, grated",
+          "qty": "1 tsp"
+        },
+        {
+          "name": "Cooking wine (optional)",
+          "qty": "2 tsp"
+        },
+        {
+          "name": "Potato starch, for velveting",
+          "qty": "10 g"
+        },
+        {
+          "name": "FOR THE DREDGE",
+          "qty": null
+        },
+        {
+          "name": "Potato starch, for crunch",
+          "qty": "50 g"
+        },
+        {
+          "name": "Flour, for color",
+          "qty": "50 g"
+        },
+        {
+          "name": "Baking powder",
+          "qty": "2 tsp"
+        },
+        {
+          "name": "Salt and black pepper",
+          "qty": "1 tsp"
+        },
+        {
+          "name": "Neutral oil spray (canola or olive oil)",
+          "qty": "for coating"
+        },
+        {
+          "name": "FOR THE SAUCE",
+          "qty": null
+        },
+        {
+          "name": "Gochujang",
+          "qty": "1 tbsp"
+        },
+        {
+          "name": "Honey",
+          "qty": "20 g"
+        },
+        {
+          "name": "Soy sauce",
+          "qty": "1 tbsp"
+        },
+        {
+          "name": "Vinegar",
+          "qty": "1 tbsp"
+        },
+        {
+          "name": "Sesame oil",
+          "qty": "1 tsp"
+        },
+        {
+          "name": "Korean chili flakes (optional)",
+          "qty": "to taste"
+        },
+        {
+          "name": "Garlic and ginger, grated",
+          "qty": "1 tsp"
+        },
+        {
+          "name": "Water",
+          "qty": "80 ml"
+        },
+        {
+          "name": "TO FINISH",
+          "qty": null
+        },
+        {
+          "name": "Sesame seeds",
+          "qty": "for topping"
+        },
+        {
+          "name": "Green onions, sliced",
+          "qty": "for topping"
+        },
+        {
+          "name": "Pickled radish (optional)",
+          "qty": "for serving"
+        }
+      ],
+      "instructions": [
+        "Marinate the chicken cubes with the salt, pepper, garlic, ginger, cooking wine, and 10 g potato starch for 20-30 minutes or longer.",
+        "Preheat the air fryer at 400 F (200 C) for 2-4 minutes. Mix the dredge ingredients and coat the chicken well, ideally on a rack so the coating stays dry.",
+        "Load the chicken into the hot air fryer and spray every piece well with oil spray until the flour looks wet and shiny. That is what makes it crunchy.",
+        "Air fry 6 minutes, flip, spray again, and cook 6 minutes more. If the color looks light, give it 2-3 extra minutes.",
+        "Meanwhile, simmer all the sauce ingredients in a small pan on low for 5-10 minutes, adding a splash of water if it reduces too much.",
+        "Toss or dip the chicken in the sauce and finish with sesame seeds and green onions. Pickled radish on the side if you have it."
+      ],
+      "batch_note": "Keep the dredge seasoning light since the sauce carries the flavor. The creator suggests making 1.5x the starch and flour so there is enough to coat; the chicken picks up about 100 g of dredge. Original used avocado oil spray, swapped to neutral oil spray here.",
+      "cameron_note": "Gochujang brings real heat. For Cameron, cut it to 1-2 tsp with extra honey, skip the chili flakes, or serve the sauce on the side for dipping.",
+      "seasonal_note": "",
+      "history": {
+        "first_used": null,
+        "last_used": null,
+        "times_made": 0,
+        "ratings": [],
+        "avg_rating": {
+          "austin": null,
+          "cameron": null,
+          "combined": null
+        }
+      },
+      "retired": false
     }
   ]
 }
