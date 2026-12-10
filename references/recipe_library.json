@@ -33462,6 +33462,100 @@
         }
       },
       "retired": false
+    },
+    {
+      "id": "marble-baked-oats",
+      "name": "Marble Baked Oats",
+      "cuisine": "British",
+      "source_account": "@fitfoodiejules",
+      "source_url": "https://www.instagram.com/reel/DfbzvLCOaww/",
+      "added_date": "2026-12-09",
+      "meal_type": "breakfast",
+      "prep": "~5 min",
+      "cook": "20-25 min",
+      "total": "~30 min",
+      "spice_level": "None",
+      "serving_note": "Single serving, cake-for-breakfast style. Double it in two dishes to make one each. Macros are rough estimates for the whole dish, not yet measured.",
+      "tags": [
+        "baked-oats",
+        "breakfast",
+        "chocolate",
+        "high-protein",
+        "protein",
+        "single-serve",
+        "vegetarian"
+      ],
+      "equipment": "Oven-safe dish or ramekin, mixing bowl",
+      "macro_strings": {
+        "austin": "400 cal | 29g P | 11g F | 47g C",
+        "cameron": "400 cal | 29g P | 11g F | 47g C"
+      },
+      "macros": {
+        "austin": {
+          "cal": 400,
+          "p": 29,
+          "f": 11,
+          "c": 47
+        },
+        "cameron": {
+          "cal": 400,
+          "p": 29,
+          "f": 11,
+          "c": 47
+        }
+      },
+      "ingredients": [
+        {
+          "name": "Oat flour (or oats blended to flour)",
+          "qty": "50 g"
+        },
+        {
+          "name": "Vegan vanilla protein powder",
+          "qty": "30 g"
+        },
+        {
+          "name": "Cocoa powder",
+          "qty": "5 g"
+        },
+        {
+          "name": "Baking powder",
+          "qty": "1/2 tsp"
+        },
+        {
+          "name": "Water or milk",
+          "qty": "160 ml"
+        },
+        {
+          "name": "Dark chocolate",
+          "qty": "1 square"
+        },
+        {
+          "name": "Chocolate chunks",
+          "qty": "5 g"
+        }
+      ],
+      "instructions": [
+        "Heat the oven to 350 F. Mix the oat flour, protein powder, baking powder, and water or milk into a batter.",
+        "Pour a third of the batter into a separate bowl and stir in the cocoa powder to make the chocolate batter.",
+        "Pour the vanilla batter into an oven-safe dish, then pour the chocolate batter over the top in a swirling motion.",
+        "Press the square of dark chocolate into the center, swirl the two batters together for a marble look, and scatter the chocolate chunks on top.",
+        "Bake 20-25 minutes, until set and cake-like. Eat warm, straight from the dish."
+      ],
+      "batch_note": "The creator is firm that vegan protein powder is essential here; whey dries baked oats out, plant-based keeps them moist. She uses water as the liquid, milk works too and adds richness.",
+      "cameron_note": "No spice, just chocolate and vanilla. Tastes like marble cake for breakfast.",
+      "seasonal_note": "",
+      "history": {
+        "first_used": null,
+        "last_used": null,
+        "times_made": 0,
+        "ratings": [],
+        "avg_rating": {
+          "austin": null,
+          "cameron": null,
+          "combined": null
+        }
+      },
+      "retired": false
     }
   ]
 }
