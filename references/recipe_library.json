@@ -33556,6 +33556,129 @@
         }
       },
       "retired": false
+    },
+    {
+      "id": "hot-honey-chicken-sausage-breakfast-sandwiches",
+      "name": "Cheddar Scallion Egg and Hot Honey Chicken Sausage Breakfast Sandwiches",
+      "cuisine": "American",
+      "source_account": "@kalememaybe",
+      "source_url": "https://www.instagram.com/reel/DZvIdeZJUkp/",
+      "added_date": "2026-12-09",
+      "meal_type": "breakfast",
+      "prep": "~20 min",
+      "cook": "~25 min",
+      "total": "~45 min",
+      "spice_level": "Mild",
+      "serving_note": "Makes 10 freezer sandwiches. Macros are rough estimates per sandwich, not yet measured.",
+      "tags": [
+        "breakfast",
+        "breakfast-sandwich",
+        "chicken",
+        "chicken-sausage",
+        "egg",
+        "freezer-friendly",
+        "high-protein",
+        "make-ahead",
+        "meal-prep",
+        "sausage",
+        "sheet-pan"
+      ],
+      "equipment": "Rimmed sheet pan, parchment, large skillet, glass for cutting egg rounds",
+      "macro_strings": {
+        "austin": "550 cal | 40g P | 27g F | 36g C",
+        "cameron": "550 cal | 40g P | 27g F | 36g C"
+      },
+      "macros": {
+        "austin": {
+          "cal": 550,
+          "p": 40,
+          "f": 27,
+          "c": 36
+        },
+        "cameron": {
+          "cal": 550,
+          "p": 40,
+          "f": 27,
+          "c": 36
+        }
+      },
+      "ingredients": [
+        {
+          "name": "Eggs",
+          "qty": "15"
+        },
+        {
+          "name": "Milk",
+          "qty": "1/2 cup"
+        },
+        {
+          "name": "Scallions, chopped",
+          "qty": "1 cup"
+        },
+        {
+          "name": "English muffins",
+          "qty": "10"
+        },
+        {
+          "name": "Butter",
+          "qty": "for toasting"
+        },
+        {
+          "name": "Ground chicken",
+          "qty": "2 lb"
+        },
+        {
+          "name": "Hot honey",
+          "qty": "1/3 cup"
+        },
+        {
+          "name": "Garlic powder",
+          "qty": "1 tsp"
+        },
+        {
+          "name": "Onion powder",
+          "qty": "1 tsp"
+        },
+        {
+          "name": "Smoked paprika",
+          "qty": "1 tsp"
+        },
+        {
+          "name": "Sharp cheddar cheese",
+          "qty": "10 slices"
+        },
+        {
+          "name": "Salt and black pepper",
+          "qty": "to taste"
+        },
+        {
+          "name": "Olive oil",
+          "qty": "for the skillet"
+        }
+      ],
+      "instructions": [
+        "Heat the oven to 350 F. Whisk the eggs, milk, scallions, 1/2 tsp salt, and black pepper together.",
+        "Line a rimmed sheet pan with parchment, grease it, pour in the eggs, and bake about 15 minutes until fully set. Cut into circles with the back of a glass, or slice into rectangles for less waste.",
+        "Halve the English muffins, spread with butter, and bake 6-8 minutes until just lightly toasted.",
+        "Mix the ground chicken with the hot honey, garlic powder, onion powder, smoked paprika, 1 tsp salt, and a pinch or two of black pepper until just combined, taking care not to overmix.",
+        "Form into 1/2-inch thick patties the width of the English muffins (they shrink as they cook). Cook in an olive-oil-coated skillet over medium heat, 5 minutes per side.",
+        "Assemble: cheddar on one muffin half, then sausage, egg, and the top half."
+      ],
+      "batch_note": "Freezer breakfast: wrap each sandwich in parchment and store in freezer-safe bags. To reheat, thaw in the fridge overnight, unwrap, and bake at 400 F for 10 minutes, or about 25 minutes straight from frozen. Leftover egg scraps are good in burritos.",
+      "cameron_note": "The hot honey in the sausage is gentle sweetness with a little warmth. Swap in regular honey for zero heat.",
+      "seasonal_note": "",
+      "history": {
+        "first_used": null,
+        "last_used": null,
+        "times_made": 0,
+        "ratings": [],
+        "avg_rating": {
+          "austin": null,
+          "cameron": null,
+          "combined": null
+        }
+      },
+      "retired": false
     }
   ]
 }
