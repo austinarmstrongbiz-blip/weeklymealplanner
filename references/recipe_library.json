@@ -33948,6 +33948,139 @@
         }
       },
       "retired": false
+    },
+    {
+      "id": "hot-honey-butter-harvest-bowl",
+      "name": "Hot Honey Butter Harvest Bowl",
+      "cuisine": "American",
+      "source_account": "@makayla_thomas_fit",
+      "source_url": "https://www.instagram.com/reel/DeiMjekhlpo/",
+      "added_date": "2026-12-10",
+      "meal_type": "dinner",
+      "prep": "~10 min",
+      "cook": "~15 min",
+      "total": "~25 min",
+      "spice_level": "Mild-Medium",
+      "serving_note": "Single bowl, built to appetite: the creator keeps the pasta to a mindful serving and flexes the rest. Macros are rough estimates for a full bowl, not yet measured.",
+      "tags": [
+        "air-fryer",
+        "bacon",
+        "bowls",
+        "chicken",
+        "fall",
+        "harvest-bowl",
+        "high-protein",
+        "hot-honey",
+        "meal-prep",
+        "tortellini"
+      ],
+      "equipment": "Air fryer, small saucepan, pot for pasta",
+      "macro_strings": {
+        "austin": "950 cal | 78g P | 32g F | 92g C",
+        "cameron": "670 cal | 55g P | 22g F | 64g C"
+      },
+      "macros": {
+        "austin": {
+          "cal": 950,
+          "p": 78,
+          "f": 32,
+          "c": 92
+        },
+        "cameron": {
+          "cal": 670,
+          "p": 55,
+          "f": 22,
+          "c": 64
+        }
+      },
+      "ingredients": [
+        {
+          "name": "FOR THE BOWL",
+          "qty": null
+        },
+        {
+          "name": "Tortellini or pasta of choice, cooked",
+          "qty": "1 mindful serving"
+        },
+        {
+          "name": "Chicken breast",
+          "qty": "1"
+        },
+        {
+          "name": "Season salt, black pepper, garlic powder, paprika, Italian seasoning",
+          "qty": "for the chicken"
+        },
+        {
+          "name": "Hot honey",
+          "qty": "for glazing"
+        },
+        {
+          "name": "Sweet potato, diced",
+          "qty": "1 small"
+        },
+        {
+          "name": "Brussels sprouts or green veggie of choice",
+          "qty": "1 cup"
+        },
+        {
+          "name": "Bacon, cooked and crumbled",
+          "qty": "1 slice"
+        },
+        {
+          "name": "Parmesan, shredded",
+          "qty": "for topping"
+        },
+        {
+          "name": "FOR THE HOT HONEY BUTTER SAUCE",
+          "qty": null
+        },
+        {
+          "name": "Butter",
+          "qty": "1/2 tbsp"
+        },
+        {
+          "name": "Hot honey",
+          "qty": "to taste"
+        },
+        {
+          "name": "Garlic, paprika, Cajun seasoning",
+          "qty": "to taste"
+        },
+        {
+          "name": "Milk",
+          "qty": "1/4 cup"
+        },
+        {
+          "name": "Parmesan, grated",
+          "qty": "1 tbsp"
+        },
+        {
+          "name": "Light cream cheese",
+          "qty": "1 tbsp"
+        }
+      ],
+      "instructions": [
+        "Cook the tortellini and set it in the bowl as the base.",
+        "Season the chicken breast with season salt, pepper, garlic, paprika, and Italian seasoning. Air fry at 400 F for 5 minutes per side, then glaze with hot honey.",
+        "Air fry the diced sweet potato and Brussels sprouts at 400 F until crisp at the edges.",
+        "Sauce: melt the butter in a small pan with hot honey, garlic, paprika, and Cajun seasoning. Whisk in the milk, parmesan, and cream cheese and simmer, whisking, until smooth. Jarred Alfredo with honey and seasonings stirred in works as a shortcut.",
+        "Build the bowl: tortellini, sliced chicken, sweet potato, Brussels sprouts, crumbled bacon, and parmesan. Drizzle the sauce over everything and toss."
+      ],
+      "batch_note": "Also great with steak instead of chicken, and she keeps it in her meal prep rotation. Saved from the reel itself; the exact cookbook version is in her paid Hungry Girl Club book, so bowl amounts here are flexible by design.",
+      "cameron_note": "Hot honey and Cajun seasoning bring gentle warmth. Use regular honey and skip the Cajun for a milder bowl.",
+      "seasonal_note": "Fall harvest bowl.",
+      "history": {
+        "first_used": null,
+        "last_used": null,
+        "times_made": 0,
+        "ratings": [],
+        "avg_rating": {
+          "austin": null,
+          "cameron": null,
+          "combined": null
+        }
+      },
+      "retired": false
     }
   ]
 }
