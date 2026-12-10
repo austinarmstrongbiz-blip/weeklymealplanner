@@ -34201,6 +34201,165 @@
         }
       },
       "retired": false
+    },
+    {
+      "id": "honey-soy-chicken-gochujang-coconut-rice",
+      "name": "Honey Soy Chicken with Creamy Gochujang Coconut Rice",
+      "cuisine": "Asian Fusion",
+      "source_account": "@creativeprincesss",
+      "source_url": "https://www.instagram.com/reel/DgcXpIEoiI7/",
+      "added_date": "2026-12-10",
+      "meal_type": "dinner",
+      "prep": "~10 min",
+      "cook": "~20 min",
+      "total": "~30 min",
+      "spice_level": "Mild-Medium",
+      "serving_note": "Serves 2. Macros are rough estimates per bowl with about 1 cup cooked basmati rice; Cameron's estimate a smaller portion. Not yet measured.",
+      "tags": [
+        "bowls",
+        "chicken",
+        "chicken-thighs",
+        "coconut-rice",
+        "gochujang",
+        "high-protein",
+        "honey-soy",
+        "rice-bowl",
+        "rice-cooker"
+      ],
+      "equipment": "Stainless steel pan, saucepan, rice cooker or pot",
+      "macro_strings": {
+        "austin": "850 cal | 38g P | 47g F | 64g C",
+        "cameron": "640 cal | 30g P | 35g F | 48g C"
+      },
+      "macros": {
+        "austin": {
+          "cal": 850,
+          "p": 38,
+          "f": 47,
+          "c": 64
+        },
+        "cameron": {
+          "cal": 640,
+          "p": 30,
+          "f": 35,
+          "c": 48
+        }
+      },
+      "ingredients": [
+        {
+          "name": "FOR THE CHICKEN",
+          "qty": null
+        },
+        {
+          "name": "Boneless, skinless chicken thighs",
+          "qty": "340 g (12 oz)"
+        },
+        {
+          "name": "Salt",
+          "qty": "to taste"
+        },
+        {
+          "name": "Neutral oil",
+          "qty": "for cooking"
+        },
+        {
+          "name": "FOR THE HONEY SOY GLAZE",
+          "qty": null
+        },
+        {
+          "name": "Honey",
+          "qty": "1 tbsp (21 g)"
+        },
+        {
+          "name": "Brown sugar",
+          "qty": "1 1/2 tsp (6 g)"
+        },
+        {
+          "name": "Water",
+          "qty": "1 tbsp (15 g)"
+        },
+        {
+          "name": "Low-sodium soy sauce",
+          "qty": "2 tbsp (32 g)"
+        },
+        {
+          "name": "FOR THE CREAMY GOCHUJANG COCONUT SAUCE",
+          "qty": null
+        },
+        {
+          "name": "Butter",
+          "qty": "1 1/2 tbsp (21 g)"
+        },
+        {
+          "name": "Garlic, minced",
+          "qty": "1 tsp (5 g)"
+        },
+        {
+          "name": "Gochujang",
+          "qty": "1 tbsp + 2 tsp (27 g)"
+        },
+        {
+          "name": "Unsweetened coconut milk",
+          "qty": "3/4 cup + 2 tbsp (210 g)"
+        },
+        {
+          "name": "Chicken bouillon",
+          "qty": "1 tsp (5 g)"
+        },
+        {
+          "name": "Soy sauce",
+          "qty": "1 tsp (5 g)"
+        },
+        {
+          "name": "Paprika",
+          "qty": "3/4 tsp (2 g)"
+        },
+        {
+          "name": "Sugar",
+          "qty": "1/2 tsp (2 g)"
+        },
+        {
+          "name": "Onion powder",
+          "qty": "1/2 tsp (1 g)"
+        },
+        {
+          "name": "Chili flakes",
+          "qty": "1/2 tsp (1 g)"
+        },
+        {
+          "name": "TO SERVE",
+          "qty": null
+        },
+        {
+          "name": "Cooked basmati rice",
+          "qty": "for 2 bowls"
+        },
+        {
+          "name": "Green onions, sliced",
+          "qty": "for topping"
+        }
+      ],
+      "instructions": [
+        "Pat the chicken thighs dry and season with salt. Add a little neutral oil to a cold stainless steel pan, lay the chicken in, and turn the heat to medium. Cook undisturbed until golden brown and the chicken releases naturally from the pan, then flip and cook through.",
+        "Stir the honey, brown sugar, water, and soy sauce together and pour over the chicken. Let it bubble 2-3 minutes, turning the chicken to coat, until the glaze is thick, sticky, and glossy. Set the chicken aside.",
+        "Sauce: melt the butter in a saucepan over medium heat, saute the garlic until fragrant, then stir in the gochujang and cook 1-2 minutes. Pour in the coconut milk and add the bouillon, soy sauce, paprika, sugar, onion powder, and chili flakes. Simmer gently 5-7 minutes until thickened and creamy.",
+        "Divide the basmati rice between two bowls, spoon the coconut sauce over, slice the glazed chicken and arrange on top. Finish with green onions and an extra drizzle of glaze."
+      ],
+      "batch_note": "Starting the chicken in a cold pan is the trick for a deep golden crust without sticking. The coconut sauce is rich; light coconut milk trims it down if you want a lighter bowl.",
+      "cameron_note": "The creator calls it gently spicy. For Cameron, halve the gochujang and skip the chili flakes; the honey and coconut keep it sweet and creamy.",
+      "seasonal_note": "",
+      "history": {
+        "first_used": null,
+        "last_used": null,
+        "times_made": 0,
+        "ratings": [],
+        "avg_rating": {
+          "austin": null,
+          "cameron": null,
+          "combined": null
+        }
+      },
+      "retired": false
     }
   ]
 }
