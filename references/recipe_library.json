@@ -34081,6 +34081,126 @@
         }
       },
       "retired": false
+    },
+    {
+      "id": "snickers-overnight-oats",
+      "name": "Snickers Overnight Oats",
+      "cuisine": "British",
+      "source_account": "@fitfoodiejules",
+      "source_url": "https://www.instagram.com/reel/DfRi5NzOfci/",
+      "added_date": "2026-12-10",
+      "meal_type": "breakfast",
+      "prep": "~10 min",
+      "cook": "0 min (no-bake)",
+      "total": "~10 min + overnight chill",
+      "spice_level": "None",
+      "serving_note": "Single serving. Double it in two ramekins to make one each. Macros are rough estimates for the whole dish, not yet measured.",
+      "tags": [
+        "breakfast",
+        "chocolate",
+        "high-protein",
+        "make-ahead",
+        "no-bake",
+        "overnight-oats",
+        "peanut-butter",
+        "protein",
+        "single-serve",
+        "vegetarian"
+      ],
+      "equipment": "Ramekin or bowl, microwave for melting chocolate",
+      "macro_strings": {
+        "austin": "610 cal | 47g P | 20g F | 59g C",
+        "cameron": "610 cal | 47g P | 20g F | 59g C"
+      },
+      "macros": {
+        "austin": {
+          "cal": 610,
+          "p": 47,
+          "f": 20,
+          "c": 59
+        },
+        "cameron": {
+          "cal": 610,
+          "p": 47,
+          "f": 20,
+          "c": 59
+        }
+      },
+      "ingredients": [
+        {
+          "name": "FOR THE OATS",
+          "qty": null
+        },
+        {
+          "name": "Oat flour (or oats blended to flour, or regular oats)",
+          "qty": "50 g"
+        },
+        {
+          "name": "Vegan vanilla protein powder",
+          "qty": "30 g"
+        },
+        {
+          "name": "Greek yogurt or skyr",
+          "qty": "100 g"
+        },
+        {
+          "name": "Milled flax seeds",
+          "qty": "5 g"
+        },
+        {
+          "name": "Peanut butter powder",
+          "qty": "10 g"
+        },
+        {
+          "name": "Water or milk",
+          "qty": "90 ml"
+        },
+        {
+          "name": "FOR THE CARAMEL LAYER",
+          "qty": null
+        },
+        {
+          "name": "Peanut butter",
+          "qty": "5-10 g"
+        },
+        {
+          "name": "Maple syrup",
+          "qty": "5-10 g"
+        },
+        {
+          "name": "FOR THE SHELL",
+          "qty": null
+        },
+        {
+          "name": "Dark chocolate",
+          "qty": "20 g"
+        },
+        {
+          "name": "Peanuts (optional)",
+          "qty": "for topping"
+        }
+      ],
+      "instructions": [
+        "Mix all the oat ingredients together in a ramekin or bowl. Refrigerate 1-2 hours to thicken.",
+        "Stir the peanut butter and maple syrup together into a caramel and spread it over the oats.",
+        "Melt the dark chocolate in the microwave and drizzle it over the top to form a shell. Scatter peanuts on top if using.",
+        "Refrigerate overnight. Crack the shell and eat cold in the morning."
+      ],
+      "batch_note": "Same creator as the Marble Baked Oats, and she sticks with vegan protein powder for texture. She uses water as the liquid; milk makes it richer.",
+      "cameron_note": "Dessert for breakfast, no spice. Peanut butter caramel under a chocolate shell.",
+      "seasonal_note": "",
+      "history": {
+        "first_used": null,
+        "last_used": null,
+        "times_made": 0,
+        "ratings": [],
+        "avg_rating": {
+          "austin": null,
+          "cameron": null,
+          "combined": null
+        }
+      },
+      "retired": false
     }
   ]
 }
