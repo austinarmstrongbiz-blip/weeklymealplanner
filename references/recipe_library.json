@@ -33343,6 +33343,125 @@
         }
       },
       "retired": false
+    },
+    {
+      "id": "blackberry-greek-yogurt-parfaits",
+      "name": "Blackberry Greek Yogurt Parfaits",
+      "cuisine": "American",
+      "source_account": "@chef_bai",
+      "source_url": "https://www.instagram.com/reel/DgtP7SWpFtG/",
+      "added_date": "2026-12-09",
+      "meal_type": "breakfast",
+      "prep": "~10 min",
+      "cook": "~10 min",
+      "total": "~25 min",
+      "spice_level": "None",
+      "serving_note": "Makes 3-4 parfaits in 16 oz mason jars and keeps 4-5 days in the fridge. Macros are rough estimates per parfait, assuming about 1/4 cup granola each, not yet measured.",
+      "tags": [
+        "blackberry",
+        "breakfast",
+        "cameron-breakfast",
+        "make-ahead",
+        "meal-prep",
+        "no-bake",
+        "parfait",
+        "vegetarian",
+        "yogurt"
+      ],
+      "equipment": "Saucepan, 16 oz mason jars (3-4)",
+      "macro_strings": {
+        "austin": "450 cal | 18g P | 15g F | 52g C",
+        "cameron": "390 cal | 16g P | 13g F | 46g C"
+      },
+      "macros": {
+        "austin": {
+          "cal": 450,
+          "p": 18,
+          "f": 15,
+          "c": 52
+        },
+        "cameron": {
+          "cal": 390,
+          "p": 16,
+          "f": 13,
+          "c": 46
+        }
+      },
+      "ingredients": [
+        {
+          "name": "FOR THE BLACKBERRY JAM",
+          "qty": null
+        },
+        {
+          "name": "Blackberries",
+          "qty": "1 package"
+        },
+        {
+          "name": "Agave or maple syrup",
+          "qty": "1-2 tbsp"
+        },
+        {
+          "name": "Filtered water",
+          "qty": "1 cup"
+        },
+        {
+          "name": "Lemon zest",
+          "qty": "1 tsp"
+        },
+        {
+          "name": "Chia seeds",
+          "qty": "2 tbsp"
+        },
+        {
+          "name": "FOR THE YOGURT",
+          "qty": null
+        },
+        {
+          "name": "Vegan Greek yogurt",
+          "qty": "1 tub (24 oz)"
+        },
+        {
+          "name": "Dragonfruit, mashed",
+          "qty": "1/2 cup"
+        },
+        {
+          "name": "FOR THE TOPPINGS",
+          "qty": null
+        },
+        {
+          "name": "Blackberries, sliced",
+          "qty": "1 package"
+        },
+        {
+          "name": "Strawberries, sliced",
+          "qty": "6-8"
+        },
+        {
+          "name": "Granola",
+          "qty": "of choice"
+        }
+      ],
+      "instructions": [
+        "Jam: add the blackberries, agave or maple syrup, water, and lemon zest to a saucepan over medium heat. Cook 7-10 minutes, then take off the heat, lightly mash the berries, stir in the chia seeds, and let cool to thicken.",
+        "Yogurt: stir the mashed dragonfruit into the Greek yogurt.",
+        "Assemble 3-4 parfaits in 16 oz mason jars: yogurt on the bottom, then blackberry jam, then the sliced blackberries and strawberries, and granola on top.",
+        "Store in the fridge and eat within 4-5 days."
+      ],
+      "batch_note": "Built for make-ahead breakfasts. Regular Greek yogurt swaps in fine for the vegan tub. If you want the granola to stay crunchy, add it right before eating instead of layering it in.",
+      "cameron_note": "Saved as a Cameron breakfast. No spice, just sweet-tart from the blackberry jam and lemon zest.",
+      "seasonal_note": "",
+      "history": {
+        "first_used": null,
+        "last_used": null,
+        "times_made": 0,
+        "ratings": [],
+        "avg_rating": {
+          "austin": null,
+          "cameron": null,
+          "combined": null
+        }
+      },
+      "retired": false
     }
   ]
 }
