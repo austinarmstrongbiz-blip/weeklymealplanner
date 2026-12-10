@@ -33679,6 +33679,99 @@
         }
       },
       "retired": false
+    },
+    {
+      "id": "blueberry-cottage-cheese-protein-pancakes",
+      "name": "Blueberry Cottage Cheese Protein Pancakes",
+      "cuisine": "American",
+      "source_account": "@noahperlofit",
+      "source_url": "https://www.instagram.com/reel/Dd5Xf0YNmiM/",
+      "added_date": "2026-12-10",
+      "meal_type": "breakfast",
+      "prep": "~10 min",
+      "cook": "~20 min",
+      "total": "~30 min",
+      "spice_level": "None",
+      "serving_note": "Normal batch makes 10 pancakes at about 122 cal and 10g protein each, per the creator. Macros below estimate a stack of 4 for Austin and 3 for Cameron, not yet measured.",
+      "tags": [
+        "blueberry",
+        "breakfast",
+        "cottage-cheese",
+        "egg",
+        "freezer-friendly",
+        "high-protein",
+        "meal-prep",
+        "pancakes",
+        "protein",
+        "vegetarian"
+      ],
+      "equipment": "Food processor or blender, cast-iron skillet or griddle, metal pancake rings (optional)",
+      "macro_strings": {
+        "austin": "488 cal | 40g P | 14g F | 50g C",
+        "cameron": "366 cal | 30g P | 11g F | 38g C"
+      },
+      "macros": {
+        "austin": {
+          "cal": 488,
+          "p": 40,
+          "f": 14,
+          "c": 50
+        },
+        "cameron": {
+          "cal": 366,
+          "p": 30,
+          "f": 11,
+          "c": 38
+        }
+      },
+      "ingredients": [
+        {
+          "name": "Low-fat cottage cheese",
+          "qty": "2 cups"
+        },
+        {
+          "name": "Eggs",
+          "qty": "4"
+        },
+        {
+          "name": "Vanilla extract",
+          "qty": "1 tsp"
+        },
+        {
+          "name": "Sugar-free maple syrup",
+          "qty": "4 tbsp"
+        },
+        {
+          "name": "Self-rising flour",
+          "qty": "1 1/4 cups"
+        },
+        {
+          "name": "Mini blueberries",
+          "qty": "100 g"
+        }
+      ],
+      "instructions": [
+        "Blend the cottage cheese, eggs, vanilla, and syrup in a food processor or blender until completely smooth.",
+        "Add the flour and blend just until combined.",
+        "Fold in the blueberries.",
+        "Cook in a greased skillet or on a griddle over medium heat (he uses metal rings for thick, tall pancakes) until bubbles form and the edges look set, then flip and cook until golden on the second side.",
+        "Serve with syrup, or cool completely and freeze for the week."
+      ],
+      "batch_note": "The original triples everything to make 30 freezer pancakes in about an hour: 6 cups cottage cheese, 12 eggs, 1 tbsp vanilla, 12 tbsp syrup, 3 3/4 cups flour, 300 g blueberries. No protein powder, the protein comes from the cottage cheese and eggs. Reheat frozen pancakes in the toaster or microwave.",
+      "cameron_note": "Sweet and mild, no spice. Tastes like classic buttermilk pancakes.",
+      "seasonal_note": "",
+      "history": {
+        "first_used": null,
+        "last_used": null,
+        "times_made": 0,
+        "ratings": [],
+        "avg_rating": {
+          "austin": null,
+          "cameron": null,
+          "combined": null
+        }
+      },
+      "retired": false
     }
   ]
 }
